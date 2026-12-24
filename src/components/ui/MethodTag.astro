@@ -1,0 +1,5 @@
+---
+import { copy } from '../../lib/site.mjs';
+const { id, lang } = Astro.props;
+---
+<li class="method">{copy[lang].methods[id]}</li>

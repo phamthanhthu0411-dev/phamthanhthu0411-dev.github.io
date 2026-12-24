@@ -1,0 +1,15 @@
+---
+import { copy } from '../../lib/site.mjs';
+import Citation from './Citation.astro';
+import CitationPopover from '../interactive/CitationPopover.astro';
+const { output: o, lang } = Astro.props;
+const c = copy[lang];
+---
+<li class:list={['pub', o.status]}>
+  <p class="years">{c.status[o.status]}{!o.confirmed && `. ${c.ui.provisional}.`}</p>
+  <h3 lang={o.title && o.title.vi === o.title.en ? 'en' : lang}>{o.title ? o.title[lang] : o.description[lang]}</h3>
+  {o.title && <p>{o.description[lang]}</p>}
+  {o.contribution && <p>{o.contribution[lang]}</p>}
+  <p><Citation output={o} /></p>
+  <CitationPopover output={o} lang={lang} />
+</li>

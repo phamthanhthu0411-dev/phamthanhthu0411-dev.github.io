@@ -1,0 +1,7 @@
+---
+// APA citation with the site owner's name in bold and the DOI as a link.
+const { output: o } = Astro.props;
+const [text] = o.apa.split(' https://doi.org/');
+const [before, me, after] = text.split(/(Ph[aạ]m, T\. T\. T\.)/);
+---
+<span class="cite" lang="en">{before}<b>{me}</b>{after}{o.doi && <>{' '}<a href={`https://doi.org/${o.doi}`}>https://doi.org/{o.doi}</a></>}</span>

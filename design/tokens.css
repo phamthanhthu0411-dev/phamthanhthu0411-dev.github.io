@@ -1,0 +1,29 @@
+/* Design tokens. The six palette colours and both font stacks mirror tailwind.config.mjs;
+   scripts/audit-build.mjs fails if they differ, and checks contrast. */
+:root {
+  color-scheme: light;
+  /* Palette */
+  --paper: #F7F5F0;      /* warm ivory page */
+  --ink: #1F2421;        /* charcoal text */
+  --muted: #5A635E;      /* secondary text */
+  --sage: #3E5C52;       /* links, buttons, selected */
+  --sage-soft: #E7ECE9;  /* quiet bands */
+  --border: #DDD9CE;     /* decorative rules only */
+  /* Supporting colours */
+  --sheet: #FFFEFA;      /* fields, raised paper */
+  --sage-deep: #26382F;  /* ethics band, footer */
+  --on-deep: #F7F5F0;
+  --slate: #3F5C69;      /* dates, method tags, focus ring */
+  --field-line: #75807A; /* borders of controls, 3:1 */
+  /* Type */
+  --serif: "Newsreader Variable", "Newsreader", Georgia, serif;
+  --sans: "Inter Variable", "Inter", system-ui, sans-serif;
+  --t-small: 0.9375rem; --t-body: 1.0625rem; --t-h3: 1.375rem;
+  --t-h2: clamp(1.75rem, 3.2vw, 2.5rem); --t-h1: clamp(2.125rem, 4.4vw, 3.375rem);
+  /* Space and shape */
+  --s1: 4px; --s2: 8px; --s3: 16px; --s4: 24px; --s5: 40px; --s6: clamp(48px, 7vw, 88px);
+  --measure: 65ch; --page: 1160px; --radius: 6px; --tap: 44px;
+  /* Calm motion: opacity and transform only */
+  --move: 180ms;
+}
+@media (prefers-reduced-motion: reduce) { :root { --move: 0ms; } }

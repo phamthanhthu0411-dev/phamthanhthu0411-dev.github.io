@@ -1,0 +1,13 @@
+---
+import { copy } from '../../lib/site.mjs';
+const { lang, sections } = Astro.props;
+const t = copy[lang].cv.controls;
+---
+<fieldset class="cv-controls js m-0 border-0 bg-sage-soft p-4 rounded-md" data-cv-controls data-count={t.count} data-none={t.none}>
+  <legend class="float-left mb-2 w-full p-0 font-semibold">{t.choose}</legend>
+  <div class="clear-both flex flex-wrap items-center gap-x-6 gap-y-1">
+    {sections.map(([id, title]) => <label class="inline-flex min-h-11 cursor-pointer items-center gap-2"><input type="checkbox" id={`cv-${lang}-${id}`} value={id} checked class="h-5 w-5 min-h-0 accent-sage" />{title}</label>)}
+    <button type="button" class="quiet" data-all>{t.all}</button>
+  </div>
+  <p class="mb-0 mt-2 text-muted" role="status" aria-live="polite"></p>
+</fieldset>

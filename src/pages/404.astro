@@ -1,0 +1,6 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { copy, link } from '../lib/site.mjs';
+---
+<BaseLayout lang="en" page="404"><section class="wrap band"><h1>{copy.en.ui.notFound}</h1><p><a href={link('en', 'home')}>{copy.en.ui.backHome}</a></p>
+<p lang="vi">{copy.vi.ui.notFound}. <a href={link('vi', 'home')}>{copy.vi.ui.backHome}</a></p></section></BaseLayout>

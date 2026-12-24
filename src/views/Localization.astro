@@ -1,0 +1,30 @@
+---
+import { copy, projects } from '../lib/site.mjs';
+import ProjectCard from '../components/ui/ProjectCard.astro';
+const { lang } = Astro.props;
+const c = copy[lang], l = c.localization;
+---
+<section class="wrap band">
+  <h1>{l.title}</h1>
+  <p class="lead">{l.intro}</p>
+  <h2>{l.areasTitle}</h2>
+  <ul class="areas">{l.areas.map(a => <li><h3>{a.title}</h3><p>{a.body}</p></li>)}</ul>
+</section>
+<section class="wrap band soft">
+  <h2>{l.servicesTitle}</h2>
+  <ul class="services">{l.services.map(x => <li>{x}</li>)}</ul>
+</section>
+<section class="wrap band">
+  <h2>{l.workTitle}</h2>
+  <ul class="projects">{projects.filter(p => p.group === 'clinical-localization').map(p => <ProjectCard project={p} lang={lang} />)}</ul>
+</section>
+<section class="wrap band soft">
+  <h2>{l.practiceTitle}</h2>
+  <ul class="areas">{l.practice.map(i => <li><h3>{i.title}</h3><p>{i.body}</p></li>)}</ul>
+</section>
+<section class="wrap band">
+  <h2>{l.ai.title}</h2>
+  <p class="lead">{l.ai.intro}</p>
+  <div class="two">{l.ai.items.map(i => <div><h3>{i.title}</h3><p>{i.body}</p></div>)}</div>
+</section>
+<section class="wrap band deep"><h2>{c.ethics.items[2].title}</h2><p>{c.ethics.items[2].body}</p></section>

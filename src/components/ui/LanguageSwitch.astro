@@ -1,0 +1,6 @@
+---
+import { link } from '../../lib/site.mjs';
+const { lang, page } = Astro.props;
+const other = lang === 'en' ? 'vi' : 'en';
+---
+<a class="lang" href={link(other, page)} lang={other} hreflang={other}>{other === 'vi' ? 'Tiếng Việt' : 'English'}</a>

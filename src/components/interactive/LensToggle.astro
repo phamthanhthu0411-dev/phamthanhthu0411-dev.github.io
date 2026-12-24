@@ -1,0 +1,11 @@
+---
+// Native radio buttons: arrow keys, focus and screen reader names come from the browser.
+import { copy } from '../../lib/site.mjs';
+const { lang } = Astro.props;
+const t = copy[lang].interactive.lens;
+---
+<fieldset class="lens js" data-lens-toggle data-now={t.now}>
+  <legend>{t.label}</legend>
+  {['plain', 'method', 'ethics'].map((id, i) => <label><input type="radio" id={`lens-${lang}-${id}`} name={`lens-${lang}`} value={id} checked={!i} /><span>{t[id]}</span></label>)}
+  <span class="sr" role="status" aria-live="polite"></span>
+</fieldset>

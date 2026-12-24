@@ -1,0 +1,27 @@
+---
+import { copy, teaching, years } from '../lib/site.mjs';
+import Classics from '../components/ui/Classics.astro';
+const { lang } = Astro.props;
+const t = copy[lang].teaching;
+---
+<section class="wrap band">
+  <h1>{t.title}</h1>
+  <p class="lead">{t.intro}</p>
+  <p>{t.note}</p>
+</section>
+<Classics lang={lang} />
+<section class="wrap band">
+  <h2>{t.courses}</h2>
+  <ul class="projects">{teaching.map(x => <li class="project">
+    <div>
+      <h3>{x.title[lang]}</h3>
+      <p class="years">{years(x, lang)}</p>
+      <p class="years">{x.audience[lang]}</p>
+    </div>
+    <div>
+      <p>{x.summary[lang]}</p>
+      {x.sessions && <><h4>{t.sessions}</h4><ol class="sessions">{x.sessions[lang].map(s => <li>{s}</li>)}</ol></>}
+      <ul class="methods">{x.activities[lang].map(a => <li>{a}</li>)}</ul>
+    </div>
+  </li>)}</ul>
+</section>

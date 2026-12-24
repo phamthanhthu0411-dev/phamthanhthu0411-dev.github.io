@@ -1,0 +1,43 @@
+---
+import { copy, projects as all, outputs, recent, link, hasContact } from '../lib/site.mjs';
+import ProjectCard from '../components/ui/ProjectCard.astro';
+import LensToggle from '../components/interactive/LensToggle.astro';
+import PublicationCard from '../components/ui/PublicationCard.astro';
+const { lang } = Astro.props;
+const c = copy[lang], r = c.research;
+// Research work only. Translation and coordination are on the CV, Localization and home pages.
+const projects = all.filter(p => p.research);
+const last = new Date().getFullYear();
+const dated = projects.flatMap(p => p.periods ?? [p]).filter(p => p.start);
+const first = Math.min(...dated.map(p => p.start));
+const list = Array.from({ length: last - first + 1 }, (_, i) => last - i).filter(y => dated.some(p => p.start <= y && (p.end === 'present' || p.end >= y)));
+---
+<section class="wrap band">
+  <h1>{r.title}</h1>
+  <p class="lead">{r.intro}</p>
+  <h2>{r.interests.title}</h2>
+  <ul class="areas interests">{r.interests.items.map(i => <li><h3>{i.title}</h3><p>{i.body}</p></li>)}</ul>
+  <p class="after"><b>{r.interests.open}</b>{hasContact && <>{' '}<a href={link(lang, 'contact')}>{r.interests.link}</a></>}</p>
+</section>
+<section class="wrap band soft">
+  <h2>{r.listTitle}</h2>
+  <div data-filter data-count={r.count}>
+    <div class="filters js">
+      <div role="group" aria-label={r.topic} class="row">
+        <button type="button" data-topic="" aria-pressed="true">{r.allTopics}</button>
+        {Object.entries(c.topics).filter(([id]) => projects.some(p => p.topics.includes(id))).map(([id, name]) => <button type="button" data-topic={id} aria-pressed="false">{name}</button>)}
+      </div>
+      {list.length > 1 && <label>{r.year} <select id={`year-${lang}`}><option value="">{r.allYears}</option>{list.map(y => <option>{y}</option>)}</select></label>}
+      <p class="years"><span role="status" data-status></span>{projects.some(p => !p.start) && ` ${r.undated}`}</p>
+    </div>
+    <LensToggle lang={lang} />
+    <ul class="projects">{recent(projects).map(p => <ProjectCard project={p} lang={lang} lenses />)}</ul>
+    <p data-empty hidden>{r.empty} <button type="button" class="quiet" data-clear>{r.clear}</button></p>
+  </div>
+</section>
+<section class="wrap band">
+  <h2>{r.outputs}</h2>
+  <p>{r.outputsNote}</p>
+  <ul class="two pubs">{outputs.map(o => <PublicationCard output={o} lang={lang} />)}</ul>
+  <p class="after"><a href={link(lang, 'writing')}>{r.writingLink}</a></p>
+</section>

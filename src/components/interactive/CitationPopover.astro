@@ -1,0 +1,18 @@
+---
+import { copy } from '../../lib/site.mjs';
+const { output: o, lang } = Astro.props;
+const t = copy[lang].interactive.cite;
+const id = `cite-${lang}-${o.id}`;
+const formats = [['APA 7th', o.apa], ['BibTeX', o.bibtex]];
+---
+<div class="cite-box js" data-cite data-done={t.done} data-fail={t.fail}>
+  <button type="button" class="quiet" aria-haspopup="dialog" aria-expanded="false" aria-controls={id} data-open aria-label={`${t.open}: ${(o.title ?? o.description)[lang]}`}>{t.open}</button>
+  <div class="cite-pop" id={id} role="dialog" aria-label={t.title} hidden>
+    <fieldset class="lens"><legend>{t.format}</legend>
+      {formats.map(([name], i) => <label><input type="radio" id={`${id}-${i}`} name={id} value={name} checked={!i} /><span>{name}</span></label>)}
+    </fieldset>
+    {formats.map(([name, text], i) => <pre lang="en" tabindex="0" aria-label={name} data-format={name} hidden={i > 0}>{text}</pre>)}
+    <div class="row"><button type="button" class="btn" data-copy-cite>{t.copy}</button><button type="button" class="quiet" data-close>{t.close}</button></div>
+    <p class="cite-say" role="status" aria-live="polite"></p>
+  </div>
+</div>

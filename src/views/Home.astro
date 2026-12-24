@@ -1,0 +1,42 @@
+---
+import { copy, projects, outputs, link } from '../lib/site.mjs';
+import HeroScene from '../components/ui/HeroScene.astro';
+import TrajectoryExplorer from '../components/interactive/TrajectoryExplorer.astro';
+import ProjectCard from '../components/ui/ProjectCard.astro';
+const { lang } = Astro.props;
+const c = copy[lang];
+const latest = outputs.find(o => o.status === 'published');
+---
+<section class="hero">
+  <div class="intro">
+    <h1>{c.hero.statement}</h1>
+    <p>{c.hero.body}</p>
+    <p class="row"><a class="btn" href={link(lang, 'research')}>{c.hero.primary}</a><a href={link(lang, 'cv')}>{c.hero.secondary}</a></p>
+  </div>
+  <HeroScene alt={c.hero.imageAlt} />
+</section>
+<section class="wrap band">
+  <h2>{c.trajectory.title}</h2>
+  <p class="lead">{c.trajectory.intro}</p>
+  <TrajectoryExplorer lang={lang} />
+  <p class="lead">{c.trajectory.aim}</p>
+</section>
+{latest && <section class="wrap band latest">
+  <h2>{c.ui.latest}</h2>
+  <div class="project">
+    <div><h3 lang="en">{latest.title[lang]}</h3><p class="years">{latest.venue}, {latest.year}</p></div>
+    <div><p>{latest.description[lang]}</p>{latest.contribution && <p>{latest.contribution[lang]}</p>}<p><a href={`https://doi.org/${latest.doi}`}>{c.ui.readArticle}</a></p></div>
+  </div>
+</section>}
+<section class="wrap band soft">
+  <h2>{c.work.title}</h2>
+  {Object.entries(c.work.groups).map(([id, g]) => <div class="group">
+    <div class="grouphead"><h3>{g.title}</h3><p>{g.body}</p></div>
+    <ul class="projects">{projects.filter(p => p.group === id).map(p => <ProjectCard project={p} lang={lang} />)}</ul>
+  </div>)}
+  <p><a href={link(lang, 'research')}>{c.work.all}</a></p>
+</section>
+<section class="wrap band deep">
+  <h2>{c.ethics.title}</h2>
+  <div class="two">{c.ethics.items.map(i => <div><h3>{i.title}</h3><p>{i.body}</p></div>)}</div>
+</section>

@@ -1,0 +1,25 @@
+---
+import { copy, projects, outputs, cred, contact, recent } from '../lib/site.mjs';
+import Citation from '../components/ui/Citation.astro';
+import TimelineEntry from '../components/ui/TimelineEntry.astro';
+import CvControls from '../components/interactive/CvControls.astro';
+const { lang } = Astro.props;
+const c = copy[lang], v = c.cv;
+const jobs = recent([...cred.experience, ...projects.filter(p => !p.hideInCv && (p.org || p.periods))]);
+const sections = ['education', 'experience', 'outputs', 'tools', 'languages'].map(id => [id, v[id]]);
+---
+<article class="wrap band cv">
+  <div class="cvhead">
+    <div><h1><span class="screen">{v.title}</span><span class="paper" aria-hidden="true">Phạm Thị Thanh Thu</span></h1>
+    <p>{[v.role, c.ui.footer, contact.email].filter(Boolean).join('. ')}</p></div>
+    <button type="button" class="btn js" data-print>{v.print}</button>
+  </div>
+  <CvControls lang={lang} sections={sections} />
+  <section data-cv="education"><h2>{v.education}</h2><ul class="timeline">{cred.education.map(i => <TimelineEntry item={i} lang={lang} />)}</ul></section>
+  <section data-cv="experience"><h2>{v.experience}</h2><ul class="timeline">{jobs.map(i => <TimelineEntry item={i} lang={lang} />)}</ul></section>
+  <section data-cv="outputs"><h2>{v.outputs}</h2><ul class="plain">{outputs.map(o => <li><b>{c.status[o.status]}.</b> <Citation output={o} /></li>)}</ul></section>
+  <div class="two">
+    <section data-cv="tools"><h2>{v.tools}</h2><ul class="plain">{cred.tools[lang].map(t => <li>{t}</li>)}</ul></section>
+    <section data-cv="languages"><h2>{v.languages}</h2><ul class="plain">{cred.languages[lang].map(t => <li>{t}</li>)}</ul></section>
+  </div>
+</article>

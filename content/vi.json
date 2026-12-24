@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "title": "Phạm Thị Thanh Thu",
+    "description": "Nghiên cứu định tính, giáo dục người lớn, dịch thuật và bản địa hóa Anh–Việt, của một sinh viên tâm lý học tại Hà Nội."
+  },
+  "nav": {
+    "home": "Trang chủ",
+    "research": "Nghiên cứu",
+    "writing": "Bài viết",
+    "teaching": "Giảng dạy",
+    "localization": "Bản địa hóa",
+    "cv": "CV",
+    "contact": "Liên hệ",
+    "skip": "Chuyển đến nội dung",
+    "label": "Menu chính"
+  },
+  "hero": {
+    "statement": "Hiểu con người qua đối thoại, ngôn ngữ và nghiên cứu cẩn trọng",
+    "body": "Tôi là nhà nghiên cứu định tính và chuyên gia bản địa hóa Anh–Việt tại Hà Nội, được đào tạo về giáo dục người lớn. Hiện tôi học Tâm lý học theo định hướng lâm sàng và tham vấn.",
+    "primary": "Tìm hiểu các nghiên cứu",
+    "secondary": "Xem CV",
+    "imageAlt": "Hai chiếc ghế bành trống đặt đối diện nhau bên khung cửa vòm nhìn ra đồi núi"
+  },
+  "trajectory": {
+    "title": "Từ khoa học xã hội đến tâm lý học",
+    "intro": "Ở mỗi chặng đường, tôi đều gặp lại một câu hỏi: điều gì giúp một người cảm thấy được thấu hiểu để có thể lên tiếng, học hỏi hoặc ra quyết định?",
+    "aim": "Các hướng này gặp nhau trong cách tôi làm việc: phương pháp định tính, sự chú tâm đến ngôn ngữ, và sự tôn trọng cách người lớn học hỏi và thay đổi."
+  },
+  "work": {
+    "title": "Công việc tiêu biểu",
+    "groups": {
+      "food-systems": {
+        "title": "Nghiên cứu định tính và hệ thống thực phẩm",
+        "body": "Phân tích định tính và điều phối workshop có sự tham gia, cùng nghiên cứu luận văn của tôi."
+      },
+      "clinical-localization": {
+        "title": "Dịch thuật và bản địa hóa",
+        "body": "Công việc Anh–Việt trong các lĩnh vực y tế, đào tạo doanh nghiệp, phát triển đội nhóm, sản phẩm và sách thiếu nhi."
+      },
+      "academic-coordination": {
+        "title": "Điều phối học thuật và đào tạo",
+        "body": "Hỗ trợ nhóm nghiên cứu, chương trình và các đối tác."
+      }
+    },
+    "all": "Tìm hiểu các nghiên cứu"
+  },
+  "ethics": {
+    "title": "Đạo đức và phạm vi chuyên môn",
+    "items": [
+      {
+        "title": "Không cung cấp dịch vụ lâm sàng",
+        "body": "Tôi là sinh viên tâm lý học, chưa phải nhà lâm sàng được cấp phép. Chứng chỉ huấn luyện sức khỏe của tôi không phải giấy phép hành nghề lâm sàng. Tôi không chẩn đoán, trị liệu hay tham vấn, và nội dung trên trang này không phải lời khuyên lâm sàng. Tôi sẽ chỉ hành nghề khi có đủ bằng cấp theo yêu cầu và được giám sát chuyên môn."
+      },
+      {
+        "title": "Người tham gia nghiên cứu",
+        "body": "Tôi không đăng tên, thông tin nhận dạng, bản gỡ băng hay bản ghi âm gốc. Các dự án chỉ được mô tả khái quát."
+      },
+      {
+        "title": "Tài liệu của khách hàng",
+        "body": "Tài liệu dịch thuộc về khách hàng đã đặt dịch. Tôi không đăng bản mẫu và không nêu tên khách hàng, nghiên cứu, sản phẩm hay bệnh nhân."
+      },
+      {
+        "title": "Nếu bạn cần hỗ trợ ngay",
+        "body": "Vui lòng liên hệ chuyên gia sức khỏe tâm thần có chuyên môn hoặc dịch vụ cấp cứu tại nơi bạn sống. Tôi không thể phản hồi các yêu cầu khẩn cấp qua trang này."
+      }
+    ]
+  },
+  "research": {
+    "title": "Nghiên cứu",
+    "intro": "Nghiên cứu định tính về học tập, đối thoại và dinh dưỡng.",
+    "listTitle": "Kinh nghiệm nghiên cứu",
+    "topic": "Chủ đề",
+    "year": "Năm",
+    "allTopics": "Tất cả chủ đề",
+    "allYears": "Tất cả các năm",
+    "count": "{n} trên {total} dự án",
+    "empty": "Không có dự án nào phù hợp với bộ lọc.",
+    "clear": "Xóa bộ lọc",
+    "undated": "Dự án chưa xác nhận năm chỉ hiện khi chọn “Tất cả các năm”.",
+    "outputs": "Công bố và luận văn",
+    "outputsNote": "Ba công trình: một bài báo khoa học, một bài hội thảo và luận văn thạc sĩ.",
+    "writingLink": "Xem các bài viết thời cao học",
+    "interests": {
+      "title": "Hướng nghiên cứu quan tâm",
+      "items": [
+        {
+          "title": "Nền kinh tế bạc, liên thế hệ và tâm lý tuổi già",
+          "body": "Việc làm, học tập và dịch vụ có thể đáp ứng một xã hội đang già hóa như thế nào, và người cao tuổi tham gia ra sao với vai trò người lao động, người học và người đóng góp. Tôi đặc biệt quan tâm đến sự gắn kết và học tập liên thế hệ, cùng tâm lý tuổi già: thích nghi với việc nghỉ hưu, đời sống cảm xúc, nhu cầu được gắn kết và sống có ý nghĩa. Hướng này tiếp nối các bài viết thời cao học của tôi về nghỉ hưu, phụ nữ lớn tuổi và đào tạo nghề, cùng luận văn về đối thoại giữa các thế hệ."
+        },
+        {
+          "title": "Tham vấn tâm lý trên nền tảng gia đình và giá trị truyền thống",
+          "body": "Tham vấn tâm lý có thể dựa trên nền tảng gia đình, các giá trị truyền thống và triết học phương Đông như thế nào. Tôi tập trung vào Ngũ thường của Khổng Tử (Nhân, Nghĩa, Lễ, Trí, Tín) và Bát Đức (Hiếu, Đễ, Trung, Tín, Lễ, Nghĩa, Liêm, Sỉ)."
+        }
+      ],
+      "open": "Tôi sẵn sàng hợp tác viết bài về các chủ đề này.",
+      "link": "Liên hệ để hợp tác viết bài"
+    }
+  },
+  "writing": {
+    "title": "Bài viết thời cao học",
+    "intro": "Luận văn và một số bài viết trong chương trình thạc sĩ giáo dục người lớn, 2019 – 2020. Tuổi già, giới và đối thoại là những chủ đề xuyên suốt nhiều bài.",
+    "note": "Đây là các bài viết trong quá trình học, chưa được công bố. Nếu bạn muốn đọc bài nào, vui lòng liên hệ với tôi.",
+    "kinds": {
+      "thesis": "Luận văn thạc sĩ",
+      "essay": "Tiểu luận",
+      "case-study": "Nghiên cứu trường hợp",
+      "report": "Báo cáo",
+      "creative-paper": "Bài viết sáng tạo",
+      "reflection": "Phản tư thực tập",
+      "course-design": "Thiết kế khóa học",
+      "dialogue": "Đối thoại viết"
+    },
+    "authorship": {
+      "sole": "Tác giả duy nhất",
+      "group": "Bài làm nhóm"
+    }
+  },
+  "teaching": {
+    "title": "Giảng dạy cho thiếu nhi và thanh thiếu niên",
+    "intro": "Các bài học tôi soạn cho những lớp học thiện nguyện, về đạo đức, quản lý cảm xúc, lòng thương người và quan hệ trong gia đình.",
+    "note": "Đây là các buổi học mang tính giáo dục, không phải tham vấn hay trị liệu. Trang này không nêu tên hay đăng hình ảnh học sinh.",
+    "sessions": "Nội dung",
+    "classics": {
+      "title": "Giá trị Nho giáo truyền thống Á Đông",
+      "intro": "Các bài học đạo đức của tôi dựa trên Bát Đức và Đệ Tử Quy, những giá trị mà nhiều gia đình Á Đông cùng gìn giữ. Các con học từng đức, sau đó học từng câu Đệ Tử Quy và tìm cách thực hành ở nhà, ở trường.",
+      "virtues": "Bát Đức",
+      "virtuesNote": "Tám đức tính quý báu của con người. Mỗi đức có một bài học riêng, với câu chuyện, trò chơi và tình huống trong cuộc sống hằng ngày của các con.",
+      "passages": "Học Đệ Tử Quy",
+      "passagesNote": "Đệ Tử Quy (弟子規) là phép tắc làm con, làm học trò và làm người trong xã hội. Sách do Lý Dục Tú biên soạn từ một đoạn trong Luận Ngữ của Đức Khổng Tử, gồm phần Tổng tựa và bảy chương.",
+      "dialogue": "Kính nghe và đối thoại",
+      "dialogueBody": "Trong các bài học này, kính nghe không có nghĩa là im lặng. Các con tập nghe cha mẹ nói hết ý, chọn thời điểm thích hợp, bình tĩnh và lễ phép nói ra suy nghĩ của mình, rồi cùng cha mẹ tìm ra giải pháp chung. Điều này gần với đề tài luận văn thạc sĩ của tôi: đối thoại giữa các thế hệ.",
+      "constants": "Ngũ thường và cảm xúc",
+      "constantsNote": "Khóa Quản lý cảm xúc năm 2025 liên hệ năm loại cảm xúc cơ bản với năm đức tính trong ngũ thường. Đây là cách gợi chuyện theo truyền thống, không phải mô hình lâm sàng."
+    },
+    "courses": "Các lớp và khóa học"
+  },
+  "localization": {
+    "title": "Bản địa hóa và công việc ngôn ngữ",
+    "intro": "Từ năm 2013, tôi làm việc với tiếng Anh và tiếng Việt trong vai trò dịch giả, người hiệu đính và chuyên gia bản địa hóa.",
+    "workTitle": "Kinh nghiệm",
+    "practiceTitle": "Cách tôi làm việc",
+    "practice": [
+      {
+        "title": "Chính xác trước hết",
+        "body": "Liều lượng, rủi ro, quyền lợi và nghĩa vụ phải mang cùng một ý nghĩa ở cả hai ngôn ngữ."
+      },
+      {
+        "title": "Viết cho đúng người đọc",
+        "body": "Bệnh nhân, công nhân nhà máy và em bé sáu tuổi cần những cách viết khác nhau. Tôi chọn giọng văn và từ ngữ phù hợp với từng người."
+      },
+      {
+        "title": "Nhất quán",
+        "body": "Tôi dùng memoQ và Lokalise để giữ thuật ngữ thống nhất giữa các tài liệu và các lần cập nhật."
+      }
+    ],
+    "areasTitle": "Các lĩnh vực tôi làm việc",
+    "areas": [
+      {
+        "title": "Y tế và nghiên cứu lâm sàng",
+        "body": "Hướng dẫn nghiên cứu dành cho bệnh nhân, áp phích, tờ thông tin, tài liệu cho cán bộ y tế và phim hoạt hình giải thích về nghiên cứu, thiết bị."
+      },
+      {
+        "title": "Đào tạo doanh nghiệp",
+        "body": "Khóa học trực tuyến về quá trình làm quen ban đầu của nhân viên mới, đánh giá hiệu suất, lãnh đạo, an toàn lao động và bảo trì thiết bị."
+      },
+      {
+        "title": "Đạo đức, tuân thủ và chính sách",
+        "body": "Bộ quy tắc ứng xử, xung đột lợi ích, chống hối lộ, phòng chống quấy rối, quyền riêng tư, phát triển bền vững, điều khoản và điều kiện."
+      },
+      {
+        "title": "Thiên hướng tính cách và phát triển đội nhóm",
+        "body": "Bản đánh giá và hồ sơ về thiên hướng tính cách, hướng dẫn cho người điều phối, sổ tay thực hành và tài liệu khai vấn."
+      },
+      {
+        "title": "Sản phẩm và giao diện",
+        "body": "Nội dung màn hình trên ô tô, ứng dụng, trang web và tờ hướng dẫn bao bì, viết vừa với không gian hiển thị."
+      },
+      {
+        "title": "Sách và trò chơi thiếu nhi",
+        "body": "Truyện, sách hoạt động, hướng dẫn trò chơi, tên nhân vật và tên động vật cho độc giả nhỏ tuổi."
+      }
+    ],
+    "servicesTitle": "Công việc cụ thể",
+    "services": [
+      "Dịch và hiệu đính",
+      "Phụ đề và chữ trên màn hình",
+      "Kiểm tra kịch bản và bản thu lồng tiếng",
+      "Kiểm thử khóa học trực tuyến bản tiếng Việt",
+      "Kiểm tra dàn trang tệp PDF và bản in",
+      "Bảng thuật ngữ",
+      "Đánh giá bản dịch máy"
+    ],
+    "ai": {
+      "title": "Đánh giá ngôn ngữ của hệ thống AI",
+      "intro": "Tôi đánh giá cách hệ thống AI nói, lắng nghe và phản hồi, bằng tiếng Anh và tiếng Việt. Mỗi nhận định đều dựa trên những chi tiết cụ thể trong cuộc trò chuyện.",
+      "items": [
+        {
+          "title": "Hội thoại bằng giọng nói",
+          "body": "Trò chuyện tự nhiên với trợ lý giọng nói và so sánh mức độ tự nhiên, hữu ích và rõ ràng."
+        },
+        {
+          "title": "Bản phiên âm giọng nói",
+          "body": "Đối chiếu bản phiên âm với bản ghi về độ chính xác, ý nghĩa và ngữ cảnh."
+        },
+        {
+          "title": "Chất lượng tìm kiếm",
+          "body": "Thử các lượt tìm kiếm thường ngày và đánh giá kết quả, gồm văn bản, hình ảnh, âm thanh và video, có phù hợp và đáp ứng đúng điều người dùng muốn hỏi hay không."
+        }
+      ]
+    }
+  },
+  "cv": {
+    "title": "Lý lịch khoa học",
+    "print": "In hoặc lưu PDF",
+    "education": "Học vấn và chứng chỉ",
+    "experience": "Kinh nghiệm",
+    "outputs": "Công bố và luận văn",
+    "tools": "Công cụ",
+    "languages": "Ngôn ngữ",
+    "role": "Nhà nghiên cứu định tính và dịch giả Anh–Việt",
+    "controls": {
+      "choose": "Chọn các mục để hiển thị và in",
+      "all": "Hiện tất cả",
+      "count": "Đang hiện {n} trên {total} mục",
+      "none": "Hãy chọn ít nhất một mục để in."
+    }
+  },
+  "contact": {
+    "title": "Liên hệ",
+    "intro": "Tôi rất mong nhận được thư trao đổi về hợp tác nghiên cứu, dịch thuật và bản địa hóa.",
+    "name": "Tên của bạn",
+    "topic": "Chủ đề",
+    "topics": [
+      "Hợp tác nghiên cứu",
+      "Dịch thuật và bản địa hóa",
+      "Khác"
+    ],
+    "message": "Nội dung",
+    "send": "Mở trong ứng dụng email",
+    "copy": "Sao chép nội dung",
+    "copied": "Đã sao chép",
+    "required": "Vui lòng nhập nội dung trước.",
+    "how": "Biểu mẫu này soạn sẵn email trên thiết bị của bạn. Trang web không tự lưu hay gửi dữ liệu.",
+    "or": "Hoặc viết thư trực tiếp tới",
+    "pending": "Bản xem trước: chưa có địa chỉ email nên chức năng gửi đang tắt.",
+    "privacyTitle": "Trước khi viết thư",
+    "privacy": "Email thông thường không phải kênh bảo mật. Vui lòng không gửi thông tin sức khỏe, dữ liệu người tham gia nghiên cứu hay tài liệu mật. Nếu tệp có nội dung nhạy cảm, hãy viết thư trước để chúng ta thống nhất cách chia sẻ an toàn.",
+    "pgp": "Dấu vân tay PGP",
+    "fit": {
+      "open": "Câu hỏi của tôi có phù hợp không?",
+      "title": "Trước khi viết thư",
+      "intro": "Bạn muốn viết về điều gì? Câu trả lời chỉ nằm trên trang này, không được gửi hay lưu lại.",
+      "close": "Đóng",
+      "go": "Tiếp tục đến biểu mẫu",
+      "options": [
+        {
+          "id": "research",
+          "topic": 0,
+          "label": "Một dự án nghiên cứu",
+          "body": "Rất phù hợp, mời bạn viết thư. Bạn nên cho biết chủ đề, phương pháp và thời gian dự kiến."
+        },
+        {
+          "id": "translation",
+          "topic": 1,
+          "label": "Dịch thuật hoặc bản địa hóa",
+          "body": "Rất phù hợp, mời bạn viết thư. Hãy cho biết lĩnh vực, độ dài và thời hạn. Vui lòng chưa gửi kèm tài liệu mật."
+        },
+        {
+          "id": "participant",
+          "topic": 2,
+          "label": "Một nghiên cứu tôi từng tham gia",
+          "body": "Trước hết, vui lòng liên hệ nhóm nghiên cứu ghi trên phiếu chấp thuận tham gia nghiên cứu, vì họ giữ dữ liệu của bạn. Nếu bạn tham gia nghiên cứu luận văn thạc sĩ của tôi, hãy viết thẳng cho tôi. Xin đừng ghi thông tin sức khỏe."
+        },
+        {
+          "id": "support",
+          "topic": null,
+          "label": "Hỗ trợ cho bản thân hoặc người khác",
+          "body": "Tôi rất tiếc vì bạn đang trải qua giai đoạn khó khăn. Tôi không thể tham vấn hay trị liệu, nên xin bạn đừng chờ thư trả lời của tôi. Bác sĩ, nhà tâm lý hoặc chuyên viên tham vấn gần bạn có thể giúp, và một người bạn tin cậy cũng vậy.",
+          "urgent": "Nếu có người đang gặp nguy hiểm, hãy gọi số khẩn cấp tại nơi bạn sống. Tại Việt Nam, gọi 115 để cấp cứu y tế. Trẻ em, hoặc người lớn lo lắng cho một em nhỏ, có thể gọi 111 miễn phí, cả ngày lẫn đêm."
+        }
+      ]
+    }
+  },
+  "ui": {
+    "present": "nay",
+    "earlier": "Trước đây",
+    "provisional": "Trích dẫn tạm thời",
+    "footer": "Hà Nội, Việt Nam",
+    "notFound": "Trang này không tồn tại",
+    "backHome": "Về trang chủ",
+    "latest": "Công bố mới nhất",
+    "readArticle": "Đọc bài báo"
+  },
+  "topics": {
+    "qualitative": "Định tính",
+    "mental-health": "Sức khỏe tâm thần và tham vấn",
+    "localization": "Bản địa hóa",
+    "policy-nutrition": "Chính sách và dinh dưỡng"
+  },
+  "methods": {
+    "qualitative": "Phân tích định tính",
+    "participatory": "Workshop có sự tham gia",
+    "mixed-methods": "Phương pháp hỗn hợp",
+    "translation": "Dịch và hiệu đính",
+    "coordination": "Điều phối",
+    "research-support": "Hỗ trợ nghiên cứu"
+  },
+  "status": {
+    "completed": "Đã hoàn thành",
+    "ongoing": "Đang thực hiện",
+    "in-preparation": "Đang chuẩn bị",
+    "published": "Đã công bố",
+    "thesis": "Luận văn thạc sĩ",
+    "conference-paper": "Bài hội thảo đã được chấp nhận"
+  },
+  "interactive": {
+    "trajectory": {
+      "open": "Chọn một chặng để đọc thêm. Với bàn phím, dùng phím mũi tên để di chuyển, Enter để mở và Escape để đóng.",
+      "label": "Các chặng đường từ 2013 đến nay",
+      "linked": "Liên kết với",
+      "close": "Đóng"
+    },
+    "lens": {
+      "label": "Đọc dự án theo góc nhìn",
+      "plain": "Ngôn ngữ dễ hiểu",
+      "method": "Phương pháp và công cụ",
+      "ethics": "Đạo đức và phản tư",
+      "now": "Đang hiện: {x}"
+    },
+    "cite": {
+      "open": "Trích dẫn",
+      "title": "Trích dẫn công trình này",
+      "format": "Định dạng",
+      "copy": "Sao chép trích dẫn",
+      "done": "Đã sao chép trích dẫn {x}",
+      "fail": "Trình duyệt chặn sao chép. Hãy bôi đen để sao chép.",
+      "close": "Đóng"
+    }
+  }
+}

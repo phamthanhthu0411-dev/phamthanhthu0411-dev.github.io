@@ -1,0 +1,188 @@
+{
+  "projects": [
+    {
+      "id": "better-diets",
+      "group": "food-systems",
+      "start": 2026,
+      "end": 2026,
+      "topics": [
+        "qualitative",
+        "policy-nutrition"
+      ],
+      "methods": [
+        "qualitative",
+        "participatory"
+      ],
+      "org": "Alliance of Bioversity International & CIAT",
+      "title": {
+        "en": "Better Diets for Nutrition",
+        "vi": "Better Diets for Nutrition"
+      },
+      "role": {
+        "en": "Independent consultant",
+        "vi": "Tư vấn độc lập"
+      },
+      "summary": {
+        "en": "Qualitative data analysis for a project with Vietnam’s National Institute of Nutrition, and coordination of participatory workshops in Sơn La province.",
+        "vi": "Phân tích dữ liệu định tính cho dự án cùng Viện Dinh dưỡng, và điều phối workshop có sự tham gia tại tỉnh Sơn La."
+      },
+      "hideInCv": true,
+      "lenses": {
+        "method": {
+          "en": "Qualitative coding in MAXQDA and participatory workshops. In the published study, teenagers made their own videos, and the team analysed both the videos and the workshop transcripts.",
+          "vi": "Mã hóa định tính bằng MAXQDA và workshop có sự tham gia. Trong nghiên cứu đã công bố, học sinh tự làm video, còn nhóm nghiên cứu phân tích cả video và bản gỡ băng workshop."
+        },
+        "ethics": {
+          "en": "In the published study, taking part was voluntary and a university ethics board gave approval. Girls and boys filmed in separate groups so that everyone could speak more freely.",
+          "vi": "Trong nghiên cứu đã công bố, việc tham gia là tự nguyện và có phê duyệt của hội đồng đạo đức một trường đại học. Nam và nữ quay phim theo nhóm riêng để ai cũng có thể chia sẻ thoải mái hơn."
+        }
+      },
+      "research": true
+    },
+    {
+      "id": "thesis",
+      "group": "food-systems",
+      "start": 2026,
+      "end": "present",
+      "topics": [
+        "qualitative"
+      ],
+      "methods": [
+        "qualitative",
+        "participatory"
+      ],
+      "org": null,
+      "title": {
+        "en": "Dialogue between generations: from thesis to publication",
+        "vi": "Đối thoại giữa các thế hệ: từ luận văn đến công bố"
+      },
+      "role": {
+        "en": "Author",
+        "vi": "Tác giả"
+      },
+      "summary": {
+        "en": "Developing my master’s thesis on learning and dialogue between retired teachers and students into a paper accepted for ICEF 2026.",
+        "vi": "Phát triển luận văn thạc sĩ về học tập và đối thoại giữa giáo viên nghỉ hưu và sinh viên thành bài viết được ICEF 2026 chấp nhận."
+      },
+      "lenses": {
+        "method": {
+          "en": "Participatory action research with five retired teachers and six students, chosen by purposive sampling. Shared activities and a dialogue were recorded, then analysed in NVivo. The 2026 paper re-reads this material with directed content analysis, and describes the design as an exploratory dialogue study.",
+          "vi": "Nghiên cứu hành động có sự tham gia với năm giáo viên nghỉ hưu và sáu sinh viên, chọn mẫu có chủ đích. Các hoạt động và buổi đối thoại được ghi lại rồi phân tích bằng NVivo. Bài viết năm 2026 phân tích lại dữ liệu này bằng phân tích nội dung có định hướng, và gọi đây là nghiên cứu đối thoại mang tính khám phá."
+        },
+        "ethics": {
+          "en": "The University of Glasgow approved the original research. Participants could withdraw at any time and checked their own transcripts. I was both researcher and facilitator, and came from the same area, so the thesis discusses how my role may have shaped the findings.",
+          "vi": "Nghiên cứu gốc được Đại học Glasgow phê duyệt về đạo đức. Người tham gia có thể rút lui bất cứ lúc nào và được kiểm tra lại bản gỡ băng của mình. Tôi vừa là người nghiên cứu, vừa là người điều phối, lại là người địa phương, nên luận văn bàn về ảnh hưởng của vai trò này đến kết quả."
+        }
+      },
+      "research": true
+    },
+    {
+      "id": "freelance",
+      "group": "clinical-localization",
+      "start": 2013,
+      "end": "present",
+      "topics": [
+        "localization"
+      ],
+      "methods": [
+        "translation"
+      ],
+      "org": null,
+      "title": {
+        "en": "Translation and localization",
+        "vi": "Dịch thuật và bản địa hóa"
+      },
+      "role": {
+        "en": "Senior translator, proofreader and localization specialist",
+        "vi": "Dịch giả cao cấp, hiệu đính và chuyên gia bản địa hóa"
+      },
+      "summary": {
+        "en": "Freelance work for international organizations, and Vietnamese localization in the team at Tridge (2021 – 2024). Clinical research and health materials, corporate learning, ethics and compliance training, personality and team development tools, product interfaces and children’s books.",
+        "vi": "Làm việc tự do cho các tổ chức quốc tế và tham gia đội bản địa hóa tiếng Việt của Tridge (2021 – 2024). Tài liệu y tế và nghiên cứu lâm sàng, đào tạo doanh nghiệp, đào tạo về đạo đức và tuân thủ, công cụ về thiên hướng tính cách và phát triển đội nhóm, giao diện sản phẩm và sách thiếu nhi."
+      },
+      "hideInCv": true
+    },
+    {
+      "id": "rmit",
+      "roleOnlyInCv": true,
+      "group": "academic-coordination",
+      "start": 2026,
+      "end": 2026,
+      "topics": [],
+      "methods": [
+        "research-support"
+      ],
+      "org": "RMIT University Vietnam",
+      "title": {
+        "en": "Research assistance",
+        "vi": "Trợ lý nghiên cứu"
+      },
+      "role": {
+        "en": "Research assistant, part-time contract",
+        "vi": "Trợ lý nghiên cứu, hợp đồng bán thời gian"
+      },
+      "summary": {
+        "en": "Part-time support for a university research project.",
+        "vi": "Hỗ trợ bán thời gian cho một dự án nghiên cứu của trường."
+      },
+      "lenses": {
+        "method": {
+          "en": "Part-time support within a university research team.",
+          "vi": "Hỗ trợ bán thời gian trong nhóm nghiên cứu của trường đại học."
+        },
+        "ethics": {
+          "en": "Details are shared only with the research team’s agreement.",
+          "vi": "Thông tin chi tiết chỉ được chia sẻ khi nhóm nghiên cứu đồng ý."
+        }
+      },
+      "research": true
+    },
+    {
+      "id": "coordination",
+      "group": "academic-coordination",
+      "start": 2016,
+      "end": 2023,
+      "periods": [
+        {
+          "start": 2016,
+          "startMonth": 12,
+          "end": 2018,
+          "endMonth": 7,
+          "role": {
+            "en": "Project coordinator",
+            "vi": "Điều phối dự án"
+          },
+          "org": "Thrive Networks"
+        },
+        {
+          "start": 2022,
+          "startMonth": 12,
+          "end": 2023,
+          "endMonth": 3,
+          "role": {
+            "en": "Vietnamese coordinator, short-term project",
+            "vi": "Điều phối viên tiếng Việt, dự án ngắn hạn"
+          },
+          "org": "The University of Queensland"
+        }
+      ],
+      "topics": [],
+      "methods": [
+        "coordination"
+      ],
+      "org": null,
+      "title": {
+        "en": "Project coordination",
+        "vi": "Điều phối dự án"
+      },
+      "role": {
+        "en": "Project coordination",
+        "vi": "Điều phối dự án"
+      },
+      "summary": {
+        "en": "Coordination between project partners, and of Vietnamese-language work on a short-term university project.",
+        "vi": "Điều phối giữa các đối tác của dự án, và điều phối công việc tiếng Việt trong một dự án ngắn hạn của trường đại học."
+      }
+    }
+  ]
+}

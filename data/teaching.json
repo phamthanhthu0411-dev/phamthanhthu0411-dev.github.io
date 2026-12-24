@@ -1,0 +1,117 @@
+[
+  {
+    "id": "children-class",
+    "start": 2021,
+    "end": 2025,
+    "title": {
+      "en": "Eight Virtues and Di Zi Gui class",
+      "vi": "Lớp thiếu nhi: Bát Đức và Đệ Tử Quy"
+    },
+    "audience": {
+      "en": "More than 20 session plans for a children’s class",
+      "vi": "Hơn 20 giáo án cho lớp thiếu nhi"
+    },
+    "summary": {
+      "en": "A long-running series on character and relationships. Take-home questions invite a child and a father or grandfather to learn about each other, and shared cooking and gardening turn the first lesson into practice.",
+      "vi": "Chuỗi bài học đạo đức qua nhiều năm. Bộ câu hỏi thấu hiểu mang về nhà giúp con và bố hoặc ông hiểu nhau hơn. Ở buổi đầu tiên, các con cùng vào bếp nấu ăn và ra vườn nhổ cỏ để thực hành chữ Hiếu."
+    },
+    "activities": {
+      "en": [
+        "Storytelling",
+        "Short plays",
+        "Picture-word puzzles",
+        "Group discussion",
+        "Parent and child questions"
+      ],
+      "vi": [
+        "Kể chuyện",
+        "Đóng kịch",
+        "Đuổi hình bắt chữ",
+        "Thảo luận nhóm",
+        "Câu hỏi thấu hiểu dành cho bố và con"
+      ]
+    }
+  },
+  {
+    "id": "emotional-regulation",
+    "start": 2025,
+    "end": 2025,
+    "title": {
+      "en": "Understanding and regulating emotions",
+      "vi": "Quản lý cảm xúc"
+    },
+    "audience": {
+      "en": "Seven sessions for school pupils, free volunteer-run summer class",
+      "vi": "Bảy buổi cho học sinh cấp 1, 2 và 3, Lớp học Đạo đức mùa hè 2025, không thu phí"
+    },
+    "summary": {
+      "en": "A course that treats emotions as natural signals, neither good nor bad. Pupils learn to notice how an emotion feels in the body, name it, look for what lies beneath it, and choose a way to calm down or ask for support.",
+      "vi": "Cảm xúc không có tốt hay xấu, đó là trạng thái tự nhiên và rất cần thiết. Các con tập nhận biết và gọi tên cảm xúc, cảm nhận phản ứng của cơ thể, tìm nguyên nhân nằm bên dưới, và bộc lộ cảm xúc một cách lành mạnh."
+    },
+    "sessions": {
+      "en": [
+        "What emotions are and what they do",
+        "Fear",
+        "Anger",
+        "Worry and overthinking",
+        "Sadness",
+        "Over-excitement",
+        "Review: a map of emotions"
+      ],
+      "vi": [
+        "Giới thiệu tổng quan về quản lý cảm xúc",
+        "Sợ hãi",
+        "Giận dữ",
+        "Lo lắng và suy nghĩ quá mức",
+        "Buồn bã",
+        "Hưng phấn quá mức",
+        "Tổng kết về quản lý cảm xúc"
+      ]
+    },
+    "activities": {
+      "en": [
+        "Emotion vocabulary",
+        "Breathing practice",
+        "Anger iceberg",
+        "Paired questions that test a worry against evidence"
+      ],
+      "vi": [
+        "Gọi tên cảm xúc",
+        "Hít thở từ bụng",
+        "Mô hình tảng băng về cơn giận",
+        "Phỏng vấn theo cặp"
+      ]
+    }
+  },
+  {
+    "id": "disability-awareness",
+    "start": 2024,
+    "end": 2024,
+    "title": {
+      "en": "Understanding and compassion: learning about disability",
+      "vi": "Hiểu và Thương"
+    },
+    "audience": {
+      "en": "One session for a children’s class",
+      "vi": "Một buổi cho lớp thiếu nhi"
+    },
+    "summary": {
+      "en": "Group activities on sensory overload, reading numbers in Braille and signing lead into a conversation about discomfort around difference, and how to respond with respect.",
+      "vi": "Các nhóm trải nghiệm những dạng khuyết tật khác nhau: quá tải giác quan, đọc số Braille, ngôn ngữ ký hiệu. Sau đó, các con chia sẻ khó khăn, nói về cảm giác sợ hãi hoặc ngượng ngùng khi gặp người khuyết tật, và học cách hiểu và thương."
+    },
+    "activities": {
+      "en": [
+        "Role play",
+        "Braille numbers",
+        "Sign language",
+        "Group reflection"
+      ],
+      "vi": [
+        "Đóng vai",
+        "Bảng số Braille",
+        "Ngôn ngữ ký hiệu",
+        "Chia sẻ cảm nhận"
+      ]
+    }
+  }
+]

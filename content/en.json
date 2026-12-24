@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "title": "Phạm Thị Thanh Thu",
+    "description": "Qualitative research, adult education and English–Vietnamese translation and localization, by a psychology student in Hanoi."
+  },
+  "nav": {
+    "home": "Home",
+    "research": "Research",
+    "writing": "Writing",
+    "teaching": "Teaching",
+    "localization": "Localization",
+    "cv": "CV",
+    "contact": "Contact",
+    "skip": "Skip to content",
+    "label": "Main menu"
+  },
+  "hero": {
+    "statement": "Understanding people through dialogue, language and careful research",
+    "body": "I am a qualitative researcher and English–Vietnamese localization specialist in Hanoi, trained in adult education. I am now studying psychology with a clinical and counselling orientation.",
+    "primary": "Read about my research",
+    "secondary": "View my CV",
+    "imageAlt": "Two empty armchairs facing each other beside an arched window that looks out on hills"
+  },
+  "trajectory": {
+    "title": "From social science to psychology",
+    "intro": "Each stage of my work has raised the same question: what helps a person feel understood well enough to speak, learn or decide?",
+    "aim": "These strands meet in the way I work: qualitative methods, attention to language, and respect for how adults learn and change."
+  },
+  "work": {
+    "title": "Selected work",
+    "groups": {
+      "food-systems": {
+        "title": "Qualitative and food systems research",
+        "body": "Qualitative analysis and participatory workshops, together with my own thesis research."
+      },
+      "clinical-localization": {
+        "title": "Translation and localization",
+        "body": "English–Vietnamese work across health, corporate learning, team development, products and children’s books."
+      },
+      "academic-coordination": {
+        "title": "Academic and training coordination",
+        "body": "Support for research teams, programs and partners."
+      }
+    },
+    "all": "Read about my research"
+  },
+  "ethics": {
+    "title": "Ethics and scope",
+    "items": [
+      {
+        "title": "No clinical services",
+        "body": "I am a psychology student, not a licensed clinician. My health coaching certificate is not a clinical licence. I do not offer diagnosis, therapy or counselling, and nothing on this site is clinical advice. I will practise only with the required qualifications and professional supervision."
+      },
+      {
+        "title": "Research participants",
+        "body": "I do not publish names, identifying details, raw transcripts or recordings here. Projects are described only in outline."
+      },
+      {
+        "title": "Client documents",
+        "body": "Translated documents belong to the clients who commissioned them. I do not show samples or name clients, studies, products or patients."
+      },
+      {
+        "title": "If you need support now",
+        "body": "Please contact a qualified mental health professional or your local emergency service. I cannot respond to urgent requests through this site."
+      }
+    ]
+  },
+  "research": {
+    "title": "Research",
+    "intro": "Qualitative research on learning, dialogue and nutrition.",
+    "listTitle": "Research experience",
+    "topic": "Theme",
+    "year": "Year",
+    "allTopics": "All themes",
+    "allYears": "All years",
+    "count": "{n} of {total} projects",
+    "empty": "No projects match these filters.",
+    "clear": "Clear filters",
+    "undated": "Projects without a confirmed year appear only under “All years”.",
+    "outputs": "Publications and thesis",
+    "outputsNote": "Three pieces of work: a journal article, a conference paper and my master’s thesis.",
+    "writingLink": "Read about my graduate writing",
+    "interests": {
+      "title": "Research interests",
+      "items": [
+        {
+          "title": "The silver economy, generations and later life",
+          "body": "How work, learning and services can respond to an ageing society, and how older adults take part as workers, learners and contributors. I am especially interested in relationships and learning between generations, and in the psychology of later life: adjusting to retirement, emotional wellbeing, and the need for connection and purpose. This continues my graduate papers on retirement, older women and vocational training, and my thesis on dialogue between generations."
+        },
+        {
+          "title": "Counselling grounded in family and traditional values",
+          "body": "How psychological counselling can build on the family, and on the traditional values and philosophies of East Asia. I focus on the Five Constants of Confucius (humaneness, righteousness, courtesy, wisdom and trust) and on the Eight Virtues (filial care, sibling respect, loyalty, trust, courtesy, righteousness, integrity and a sense of shame)."
+        }
+      ],
+      "open": "I am open to co-writing papers on these topics.",
+      "link": "Get in touch about a paper"
+    }
+  },
+  "writing": {
+    "title": "Graduate writing",
+    "intro": "My thesis and selected papers from my master’s degree in adult education, 2019 – 2020. Ageing, gender and dialogue run through much of this work.",
+    "note": "These are student works. They have not been published. If you would like to read one, please ask.",
+    "kinds": {
+      "thesis": "Master’s thesis",
+      "essay": "Essay",
+      "case-study": "Case study",
+      "report": "Report",
+      "creative-paper": "Creative paper",
+      "reflection": "Placement reflection",
+      "course-design": "Course design",
+      "dialogue": "Written dialogue"
+    },
+    "authorship": {
+      "sole": "Sole author",
+      "group": "Group work"
+    }
+  },
+  "teaching": {
+    "title": "Teaching children and young people",
+    "intro": "Lessons I have written for volunteer classes: Confucian ethics, emotions, empathy and family relationships.",
+    "note": "These are educational sessions, not counselling or therapy. No pupils are named or pictured.",
+    "sessions": "Topics",
+    "classics": {
+      "title": "Rooted in the Confucian tradition",
+      "intro": "My values lessons draw on the ethics that families across East Asia have long shared. They begin with the Eight Virtues, then read the Di Zi Gui line by line and ask what each line means at home and at school today.",
+      "virtues": "The Eight Virtues",
+      "virtuesNote": "Each virtue has its own lesson, with stories, games and situations from the children’s own lives.",
+      "passages": "Reading the Di Zi Gui",
+      "passagesNote": "The Di Zi Gui (弟子規, Vietnamese: Đệ Tử Quy) is a Qing dynasty primer by Li Yuxiu, based on a passage in the Analects of Confucius. It covers conduct at home, with friends and in study.",
+      "dialogue": "Respect that leaves room for dialogue",
+      "dialogueBody": "In these lessons, respect does not mean silence. Pupils practise listening to the end, waiting for a calm moment, saying what they think, and looking for a solution both sides can accept. This is close to the subject of my master’s research: dialogue between generations.",
+      "constants": "The Five Constants and emotions",
+      "constantsNote": "The 2025 course on emotions pairs five feelings with the Five Constants. This is a traditional way to start a conversation, not a clinical model."
+    },
+    "courses": "Classes and courses"
+  },
+  "localization": {
+    "title": "Localization and language work",
+    "intro": "I have worked between English and Vietnamese since 2013 as a translator, proofreader and localization specialist.",
+    "workTitle": "Experience",
+    "practiceTitle": "How I work",
+    "practice": [
+      {
+        "title": "Accuracy first",
+        "body": "Doses, risks, rights and obligations must carry the same meaning in both languages."
+      },
+      {
+        "title": "Written for the reader",
+        "body": "A patient, a factory worker and a six-year-old need different Vietnamese. I choose the tone and vocabulary for each."
+      },
+      {
+        "title": "Consistency",
+        "body": "I use memoQ and Lokalise to keep terms consistent across documents and updates."
+      }
+    ],
+    "areasTitle": "Fields I work in",
+    "areas": [
+      {
+        "title": "Health and clinical research",
+        "body": "Patient guides, posters, leaflets, clinic staff guides and explanatory animations about studies and devices."
+      },
+      {
+        "title": "Corporate learning",
+        "body": "E-learning on onboarding, performance reviews, leadership, workplace safety and equipment maintenance."
+      },
+      {
+        "title": "Ethics, compliance and policy",
+        "body": "Codes of conduct, conflicts of interest, anti-bribery, harassment prevention, privacy, sustainability, and terms and conditions."
+      },
+      {
+        "title": "Personality and team development",
+        "body": "Personality preference questionnaires and profiles, facilitator guides, workshop journals and coaching materials."
+      },
+      {
+        "title": "Products and interfaces",
+        "body": "In-car display text, app and website strings, and packaging leaflets, written to fit the space on screen."
+      },
+      {
+        "title": "Children’s books and games",
+        "body": "Storybooks, activity books, game instructions, and character and animal names for young readers."
+      }
+    ],
+    "servicesTitle": "What I do",
+    "services": [
+      "Translation and proofreading",
+      "Subtitles and on-screen text",
+      "Voice-over script and recording checks",
+      "Testing of finished e-learning modules in Vietnamese",
+      "Layout checks of PDF and print files",
+      "Glossaries and terminology",
+      "Evaluation of machine translation"
+    ],
+    "ai": {
+      "title": "Language evaluation of AI systems",
+      "intro": "I assess how AI systems speak, listen and respond, in English and Vietnamese. I explain each judgement with specific moments from the exchange.",
+      "items": [
+        {
+          "title": "Voice conversations",
+          "body": "Holding natural spoken conversations with voice assistants and comparing how natural, helpful and clear they are."
+        },
+        {
+          "title": "Speech transcripts",
+          "body": "Checking transcripts against recordings for accuracy, meaning and context."
+        },
+        {
+          "title": "Search quality",
+          "body": "Testing everyday searches and judging whether the results, including text, images, audio and video, are relevant and answer what a person is really asking."
+        }
+      ]
+    }
+  },
+  "cv": {
+    "title": "Curriculum vitae",
+    "print": "Print or save as PDF",
+    "education": "Education and certificates",
+    "experience": "Experience",
+    "outputs": "Publications and thesis",
+    "tools": "Tools",
+    "languages": "Languages",
+    "role": "Qualitative researcher and English–Vietnamese translator",
+    "controls": {
+      "choose": "Choose sections to show and print",
+      "all": "Show all",
+      "count": "{n} of {total} sections shown",
+      "none": "Choose at least one section to print."
+    }
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "I welcome messages about research collaboration, translation and localization.",
+    "name": "Your name",
+    "topic": "Subject",
+    "topics": [
+      "Research collaboration",
+      "Translation and localization",
+      "Other"
+    ],
+    "message": "Message",
+    "send": "Open in my email app",
+    "copy": "Copy message",
+    "copied": "Copied",
+    "required": "Please write a message first.",
+    "how": "This form prepares an email on your device. The site does not store or send anything itself.",
+    "or": "Or write directly to",
+    "pending": "Preview: the email address has not been added yet, so sending is switched off.",
+    "privacyTitle": "Before you write",
+    "privacy": "Ordinary email is not a secure channel. Please do not send health information, participant data or confidential documents. If a file is sensitive, write first and we will agree on a safe way to share it.",
+    "pgp": "PGP fingerprint",
+    "fit": {
+      "open": "Is my question a good fit?",
+      "title": "Before you write",
+      "intro": "What is your message about? Your answer stays on this page and is not sent or saved.",
+      "close": "Close",
+      "go": "Continue to the form",
+      "options": [
+        {
+          "id": "research",
+          "topic": 0,
+          "label": "A research project",
+          "body": "Yes, please write. It helps to mention the topic, the method and your timeline."
+        },
+        {
+          "id": "translation",
+          "topic": 1,
+          "label": "Translation or localization",
+          "body": "Yes, please write. Tell me the field, the length and the deadline. Please do not attach confidential files yet."
+        },
+        {
+          "id": "participant",
+          "topic": 2,
+          "label": "A study I took part in",
+          "body": "Please first contact the team named on your consent form, because they hold your data. If you took part in my master’s study, write to me directly. Leave out health details."
+        },
+        {
+          "id": "support",
+          "topic": null,
+          "label": "Support for myself or someone else",
+          "body": "I am sorry things are hard right now. I cannot offer counselling or therapy, so please do not wait for a reply from me. A doctor, psychologist or counsellor near you can help, and so can someone you trust.",
+          "urgent": "If anyone is in danger now, call your local emergency number. In Vietnam, call 115 for a medical emergency. Children, and adults worried about a child, can call 111 free of charge, day or night."
+        }
+      ]
+    }
+  },
+  "ui": {
+    "present": "present",
+    "earlier": "Earlier",
+    "provisional": "Provisional citation",
+    "footer": "Hanoi, Vietnam",
+    "notFound": "This page does not exist",
+    "backHome": "Go to the home page",
+    "latest": "Latest publication",
+    "readArticle": "Read the article"
+  },
+  "topics": {
+    "qualitative": "Qualitative",
+    "mental-health": "Mental health and counselling",
+    "localization": "Localization",
+    "policy-nutrition": "Policy and nutrition"
+  },
+  "methods": {
+    "qualitative": "Qualitative analysis",
+    "participatory": "Participatory workshops",
+    "mixed-methods": "Mixed methods",
+    "translation": "Translation and review",
+    "coordination": "Coordination",
+    "research-support": "Research support"
+  },
+  "status": {
+    "completed": "Completed",
+    "ongoing": "Ongoing",
+    "in-preparation": "In preparation",
+    "published": "Published",
+    "thesis": "Master’s thesis",
+    "conference-paper": "Accepted conference paper"
+  },
+  "interactive": {
+    "trajectory": {
+      "open": "Choose a stage to read more. With a keyboard, use the arrow keys, Enter to open and Escape to close.",
+      "label": "Career stages, 2013 to today",
+      "linked": "Connected to",
+      "close": "Close"
+    },
+    "lens": {
+      "label": "Read the projects as",
+      "plain": "Plain language",
+      "method": "Methodology and tools",
+      "ethics": "Ethics and reflexivity",
+      "now": "Showing: {x}"
+    },
+    "cite": {
+      "open": "Cite",
+      "title": "Cite this work",
+      "format": "Format",
+      "copy": "Copy citation",
+      "done": "{x} citation copied",
+      "fail": "Copying was blocked. Select the text to copy it.",
+      "close": "Close"
+    }
+  }
+}

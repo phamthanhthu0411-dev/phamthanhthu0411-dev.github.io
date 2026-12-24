@@ -1,0 +1,261 @@
+{
+  "virtues": [
+    {
+      "han": "孝",
+      "name": {
+        "en": "Filial care",
+        "vi": "Hiếu"
+      },
+      "body": {
+        "en": "Caring for parents in words and in small daily acts",
+        "vi": "Lòng hiếu thảo với ông bà, cha mẹ, qua lời nói lễ phép và hành động hiếu thảo"
+      }
+    },
+    {
+      "han": "悌",
+      "name": {
+        "en": "Sibling respect",
+        "vi": "Đễ"
+      },
+      "body": {
+        "en": "Giving way to and respecting brothers and sisters",
+        "vi": "Lòng kính nhường giữa anh chị em ruột"
+      }
+    },
+    {
+      "han": "忠",
+      "name": {
+        "en": "Loyalty",
+        "vi": "Trung"
+      },
+      "body": {
+        "en": "Being faithful, honest and fair to everyone",
+        "vi": "Trung thành, trung thực, ngay thẳng, không thiên lệch"
+      }
+    },
+    {
+      "han": "信",
+      "name": {
+        "en": "Trust",
+        "vi": "Tín"
+      },
+      "body": {
+        "en": "Keeping promises and being on time",
+        "vi": "Giữ lời hứa mình đã nói ra với người khác, đúng giờ giấc"
+      }
+    },
+    {
+      "han": "禮",
+      "name": {
+        "en": "Courtesy",
+        "vi": "Lễ"
+      },
+      "body": {
+        "en": "Respect that grows from affection and holds relationships together",
+        "vi": "Sự tôn trọng người khác, xuất phát từ yêu thương, kính mến"
+      }
+    },
+    {
+      "han": "義",
+      "name": {
+        "en": "Righteousness",
+        "vi": "Nghĩa"
+      },
+      "body": {
+        "en": "Helping others and standing on the side of what is right",
+        "vi": "Nghĩa khí: sẵn sàng giúp đỡ người khác, đứng về phía lẽ phải"
+      }
+    },
+    {
+      "han": "廉",
+      "name": {
+        "en": "Integrity",
+        "vi": "Liêm"
+      },
+      "body": {
+        "en": "Freedom from greed, told through the Vietnamese scholar-official Trần Bích San",
+        "vi": "Liêm khiết, trong sạch, không tham lam, qua câu chuyện Trần Bích San"
+      }
+    },
+    {
+      "han": "恥",
+      "name": {
+        "en": "A sense of shame",
+        "vi": "Sỉ"
+      },
+      "body": {
+        "en": "Telling right from wrong, and pausing before doing harm",
+        "vi": "Biết phân biệt đúng sai, biết hổ thẹn trước việc sai trái"
+      }
+    }
+  ],
+  "passages": [
+    {
+      "han": "首孝弟，次謹信",
+      "theme": {
+        "en": "Where to begin",
+        "vi": "Hiếu đễ trước, kế cẩn tín"
+      },
+      "body": {
+        "en": "The opening verse and its seven themes. Pupils find a verb or an adjective that shows each one in themselves.",
+        "vi": "Phần Tổng tựa và bảy chủ đề của sách. Mỗi con nêu một động từ hoặc tính từ thể hiện từng đức tính ở bản thân."
+      }
+    },
+    {
+      "han": "父母呼，應勿緩",
+      "theme": {
+        "en": "Listening and answering",
+        "vi": "Cha mẹ gọi, trả lời ngay"
+      },
+      "body": {
+        "en": "Hear a parent out, then talk it through calmly when you see things differently.",
+        "vi": "Kính nghe cha mẹ nói hết ý, rồi bình tĩnh, lễ phép đối thoại về điều con thấy chưa hợp lý."
+      }
+    },
+    {
+      "han": "冬則溫，夏則凊",
+      "theme": {
+        "en": "Everyday warmth",
+        "vi": "Đông ủ ấm, hạ quạt mát"
+      },
+      "body": {
+        "en": "From warming a father’s bed in an old story to a glass of water and a kind question today.",
+        "vi": "Từ câu chuyện cậu bé Hoàng Hương đến cốc nước và lời thăm hỏi cha mẹ hôm nay."
+      }
+    },
+    {
+      "han": "事雖小，勿擅為",
+      "theme": {
+        "en": "Asking first",
+        "vi": "Việc dù nhỏ, chớ tự làm"
+      },
+      "body": {
+        "en": "The difference between taking initiative and acting without telling anyone.",
+        "vi": "Phân biệt chủ động làm với tùy tiện làm, và tập xin phép trước."
+      }
+    },
+    {
+      "han": "身有傷，貽親憂",
+      "theme": {
+        "en": "Looking after yourself",
+        "vi": "Thân bị thương, cha mẹ lo"
+      },
+      "body": {
+        "en": "Why a child’s health and conduct matter to the people who love them.",
+        "vi": "Vì sao sức khỏe và đạo đức của con khiến cha mẹ lo lắng."
+      }
+    },
+    {
+      "han": "親有過，諫使更",
+      "theme": {
+        "en": "Speaking up with respect",
+        "vi": "Cha mẹ lỗi, khuyên sửa đổi"
+      },
+      "body": {
+        "en": "Parents can be wrong. Choose the right moment, speak gently, and ask a trusted adult for help.",
+        "vi": "Cha mẹ cũng có lúc chưa đúng. Con chọn thời điểm thích hợp, khuyên với “mặt tươi vui, lời êm dịu”, và nhờ người lớn có uy tín giúp."
+      }
+    },
+    {
+      "han": "親有疾，藥先嘗",
+      "theme": {
+        "en": "When a parent is ill",
+        "vi": "Cha mẹ bệnh, nếm thuốc trước"
+      },
+      "body": {
+        "en": "Noticing the signs, asking, and taking on more at home.",
+        "vi": "Để ý khi cha mẹ mệt, thăm hỏi và chủ động làm việc nhà."
+      }
+    },
+    {
+      "han": "喪三年，常悲咽",
+      "theme": {
+        "en": "Grief and remembrance",
+        "vi": "Tang ba năm, ơn thường nhớ"
+      },
+      "body": {
+        "en": "A group discussion about loss, gratitude and what a funeral is for.",
+        "vi": "Thảo luận nhóm về tang lễ, lòng biết ơn và sự chân thành khi tưởng nhớ người đã mất."
+      }
+    },
+    {
+      "han": "見人善，即思齊",
+      "theme": {
+        "en": "Learning from friends",
+        "vi": "Thấy người tốt, nên sửa mình"
+      },
+      "body": {
+        "en": "Naming the good in others, and choosing one quality to grow.",
+        "vi": "Nhận ra điểm tốt của bạn và sửa đổi bản thân từ những việc nhỏ."
+      }
+    },
+    {
+      "han": "聞過怒，聞譽樂",
+      "theme": {
+        "en": "Praise and criticism",
+        "vi": "Nghe lỗi giận, nghe khen vui"
+      },
+      "body": {
+        "en": "Why criticism stings, and how to thank a friend for honesty.",
+        "vi": "Vì sao lời phê bình làm mình buồn, và cách cảm ơn người bạn đã chỉ ra khuyết điểm của mình."
+      }
+    }
+  ],
+  "constants": [
+    {
+      "han": "智",
+      "emotion": {
+        "en": "Fear",
+        "vi": "Sợ hãi"
+      },
+      "virtue": {
+        "en": "Wisdom",
+        "vi": "Trí"
+      }
+    },
+    {
+      "han": "仁",
+      "emotion": {
+        "en": "Anger",
+        "vi": "Giận dữ"
+      },
+      "virtue": {
+        "en": "Humaneness",
+        "vi": "Nhân"
+      }
+    },
+    {
+      "han": "義",
+      "emotion": {
+        "en": "Sadness",
+        "vi": "Buồn bã"
+      },
+      "virtue": {
+        "en": "Righteousness",
+        "vi": "Nghĩa"
+      }
+    },
+    {
+      "han": "禮",
+      "emotion": {
+        "en": "Joy",
+        "vi": "Vui mừng"
+      },
+      "virtue": {
+        "en": "Courtesy",
+        "vi": "Lễ"
+      }
+    },
+    {
+      "han": "信",
+      "emotion": {
+        "en": "Worry",
+        "vi": "Lo lắng"
+      },
+      "virtue": {
+        "en": "Trust",
+        "vi": "Tín"
+      }
+    }
+  ]
+}

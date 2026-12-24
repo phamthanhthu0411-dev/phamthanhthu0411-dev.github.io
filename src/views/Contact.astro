@@ -1,0 +1,32 @@
+---
+import { copy, contact } from '../lib/site.mjs';
+import FitCheckDrawer from '../components/interactive/FitCheckDrawer.astro';
+const { lang } = Astro.props;
+const c = copy[lang].contact;
+const support = copy[lang].ethics.items[3];
+---
+<section class="wrap band">
+  <h1>{c.title}</h1>
+  <p class="lead">{c.intro}</p>
+  <p class="js"><button type="button" class="quiet" data-fit-open aria-haspopup="dialog" aria-expanded="false">{c.fit.open}</button></p>
+  <div class="two">
+    <form data-mail={contact.email} data-required={c.required}>
+      <label for={`name-${lang}`}>{c.name}</label><input id={`name-${lang}`} name="name" autocomplete="name" />
+      <label for={`topic-${lang}`}>{c.topic}</label><select id={`topic-${lang}`} name="topic">{c.topics.map(t => <option>{t}</option>)}</select>
+      <label for={`msg-${lang}`}>{c.message}</label><textarea id={`msg-${lang}`} name="message" rows="7"></textarea>
+      <p data-error role="alert"></p>
+      <div class="row"><button class="btn" disabled={!contact.email}>{c.send}</button>
+      <button type="button" class="quiet" data-copymsg data-done={c.copied}>{c.copy}</button></div>
+      <p class="years">{contact.email ? c.how : c.pending}</p>
+    </form>
+    <div>
+      {contact.email && <p>{c.or}<br /><a href={`mailto:${contact.email}`}>{contact.email}</a></p>}
+      {contact.linkedin && <p><a href={contact.linkedin}>LinkedIn</a></p>}
+      {contact.orcid && <p><a href={contact.orcid}>ORCID</a></p>}
+      <h2>{c.privacyTitle}</h2><p>{c.privacy}</p>
+      <h2>{support.title}</h2><p>{support.body}</p>
+      {contact.pgpFingerprint && <p>{c.pgp}<br /><code>{contact.pgpFingerprint}</code></p>}
+    </div>
+  </div>
+  <FitCheckDrawer lang={lang} />
+</section>

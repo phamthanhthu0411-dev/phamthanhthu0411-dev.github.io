@@ -1,0 +1,19 @@
+---
+// Ethical contact: helps people write to the right place, and never invites clinical requests.
+import { copy } from '../../lib/site.mjs';
+const { lang } = Astro.props;
+const t = copy[lang].contact.fit;
+---
+<dialog class="drawer" data-fit aria-labelledby={`fit-${lang}`}>
+  <h2 id={`fit-${lang}`}>{t.title}</h2>
+  <fieldset class="m-0 border-0 p-0">
+    <legend class="mb-3 p-0">{t.intro}</legend>
+    <div class="grid gap-1">
+      {t.options.map((o, i) => <label class="flex min-h-11 cursor-pointer items-center gap-3"><input type="radio" id={`fit-${lang}-${o.id}`} name={`fit-${lang}`} value={o.id} checked={!i} class="h-5 w-5 min-h-0 shrink-0 accent-sage" />{o.label}</label>)}
+    </div>
+  </fieldset>
+  <div class="my-6 bg-sage-soft p-5" aria-live="polite">
+    {t.options.map(o => <div data-answer={o.id} data-topic={o.topic ?? undefined}><p class="mb-0">{o.body}</p>{o.urgent && <p class="mb-0 mt-3 font-semibold">{o.urgent}</p>}</div>)}
+  </div>
+  <div class="row"><button type="button" class="btn" data-go-form>{t.go}</button><button type="button" class="quiet" data-close>{t.close}</button></div>
+</dialog>

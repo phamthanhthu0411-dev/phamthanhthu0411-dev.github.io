@@ -1,0 +1,12 @@
+---
+import { years } from '../../lib/site.mjs';
+const { item, lang } = Astro.props;
+const org = typeof item.org === 'string' ? item.org : item.org?.[lang];
+---
+<li class="entry">
+  <span class="years">{item.periods ? item.periods.map(p => <span class="line">{years({ start: p.start, end: p.end }, lang)}</span>) : years(item, lang)}</span>
+  <b>{item.role ? item.role[lang] : item.title[lang]}</b>
+  {item.periods
+    ? <span>{item.periods.map(p => <span class="line">{p.role[lang]}, {p.org} ({years(p, lang)})</span>)}</span>
+    : <span>{[org, item.role && !item.roleOnlyInCv && item.title[lang] !== item.role[lang] && item.title[lang]].filter(Boolean).join(', ')}</span>}
+</li>

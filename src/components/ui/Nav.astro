@@ -1,0 +1,8 @@
+---
+import { copy, pages, link } from '../../lib/site.mjs';
+const { lang, page } = Astro.props;
+const c = copy[lang];
+---
+<nav aria-label={c.nav.label}>
+  {pages.filter(p => p !== 'home').map(p => <a href={link(lang, p)} aria-current={p === page ? 'page' : undefined}>{c.nav[p]}</a>)}
+</nav>

@@ -1,0 +1,66 @@
+/* Interactive modules.
+   Motion & A11y Guard: only opacity and transform may move, always through --move.
+   scripts/audit-build.mjs fails the build if another property is animated. */
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:0ms!important;animation:none!important;scroll-behavior:auto!important}}
+[data-motion=reduce]{--move:0ms}
+html.has-js .nojs{display:none}
+
+/* Shared segmented control: LensToggle and the citation formats */
+.lens{border:0;margin:0 0 var(--s3);padding:0;display:flex;flex-wrap:wrap;gap:var(--s2)}
+.lens legend{padding:0;margin-bottom:var(--s2);font-weight:600}
+.lens label{position:relative;display:inline-flex}
+.lens input{position:absolute;inset:0;width:100%;height:100%;min-height:0;margin:0;opacity:0;cursor:pointer}
+.lens label span{display:inline-flex;align-items:center;min-height:var(--tap);padding:8px 16px;border:1px solid var(--field-line);border-radius:var(--radius);font-size:var(--t-small);background:var(--sheet)}
+.lens input:checked+span{background:var(--slate);border-color:var(--slate);color:var(--sheet)}
+.lens input:hover+span{border-color:var(--ink)}
+.lens input:focus-visible+span{outline:3px solid var(--slate);outline-offset:3px}
+[data-lens]{transition:opacity var(--move)}
+@starting-style{[data-lens]{opacity:0}}
+.lens-name{display:block;font-weight:600}html.has-js .lens-name{display:none}
+
+/* TrajectoryExplorer: a list first, a chart when there is room and JavaScript */
+.tx{margin:var(--s4) 0}
+.tx>ol{position:relative;display:grid;gap:var(--s2)}
+.tx-strand,.tx-year,.tx-lines{display:none}
+.tx-node{width:100%;min-height:52px;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;text-align:start;background:var(--sheet);border-width:1px 1px 1px 6px;line-height:1.25;overflow-wrap:break-word}
+.tx-node span+span{font-weight:600}
+.tx-when{color:var(--slate);font-variant-numeric:tabular-nums}
+.s-language{border-left-color:var(--slate)}.s-education{border-left-color:#8a6f3f}.s-research{border-left-color:var(--sage)}.s-psychology{border-left-color:#7a4a5c}
+.tx-node[aria-expanded=true]{background:var(--sage-deep);border-color:var(--sage-deep);color:var(--on-deep)}
+.tx-node[aria-expanded=true] .tx-when{color:inherit}
+.tx-node.is-near{border-block-color:var(--ink);border-inline-end-color:var(--ink)}
+.tx-panel{position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:var(--s3) 48px;padding:var(--s4);background:var(--sage-soft);transition:opacity var(--move),transform var(--move)}
+@starting-style{.tx-panel{opacity:0;transform:translateY(6px)}}
+.tx-panel ul{display:grid;gap:var(--s2)}.tx-panel li{font-size:1rem}
+.tx-panel h4{margin-top:0}
+.link{min-height:24px;padding:2px 0;border:0;color:var(--sage);text-decoration:underline;text-underline-offset:4px;text-align:start;font-weight:600}
+.tx-close{justify-self:start}
+@media(min-width:1100px){
+  html.has-js .tx>ol{grid-template-columns:var(--cols);grid-template-rows:28px;grid-auto-rows:auto;gap:28px 6px}
+  html.has-js .tx-item{display:contents}
+  html.has-js .tx-strand{display:flex;grid-column:1;align-items:center;font:500 1.0625rem/1.25 var(--serif)}
+  html.has-js .tx-year{display:block;grid-row:1;color:var(--slate);font-size:var(--t-small)}
+  html.has-js .tx-node{position:relative;z-index:1;height:100%;min-height:72px;padding:8px 4px 8px 8px;font-size:.8125rem}
+  html.has-js .tx-panel{grid-column:1/-1;grid-row:7}
+  html.has-js .tx-lines{display:block;position:absolute;inset:0;pointer-events:none}
+  .tx-lines svg{width:100%;height:100%;overflow:visible}
+  .tx-lines path{fill:none;stroke:#a9a48f;stroke-width:1.5;transition:opacity var(--move)}
+  .has-active .tx-lines path{opacity:.45}.has-active .tx-lines path.on{opacity:1;stroke:var(--sage-deep);stroke-width:3}
+}
+@media(max-width:640px){.tx-panel{grid-template-columns:minmax(0,1fr);padding:var(--s3)}}
+
+
+/* CitationPopover */
+.cite-box{position:relative;display:inline-block}
+.cite-box:has(.cite-pop:not([hidden])){display:block}
+.cite-pop{position:absolute;z-index:5;top:calc(100% + 8px);left:0;width:min(560px,100%);padding:var(--s3);background:var(--sheet);border:1px solid var(--field-line);border-radius:var(--radius);box-shadow:0 8px 28px rgb(42 43 40/.18);transition:opacity var(--move),transform var(--move)}
+@starting-style{.cite-pop{opacity:0;transform:translateY(-6px)}}
+.cite-pop pre{margin:0 0 var(--s3);padding:12px;max-height:220px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--paper);font:.875rem/1.55 ui-monospace,Menlo,Consolas,monospace}
+.cite-say{min-height:1.65em;margin:var(--s2) 0 0;font-weight:600}
+@media print{.lens,.cite-box,.cv-controls,.drawer{display:none!important}}
+
+/* FitCheckDrawer: a native modal dialog on the right edge */
+.drawer{position:fixed;inset:0 0 0 auto;width:min(520px,100%);height:100%;max-width:none;max-height:none;margin:0;padding:var(--s5) var(--s4);border:0;border-left:1px solid var(--border);background:var(--sheet);color:var(--ink);overflow-y:auto;transition:opacity var(--move),transform var(--move)}
+.drawer::backdrop{background:rgb(31 36 33/.45)}
+@starting-style{.drawer[open]{opacity:0;transform:translateX(24px)}}
+form+div h2:not(:first-child){margin-top:var(--s4)}

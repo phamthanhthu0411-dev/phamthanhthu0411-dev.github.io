@@ -1,0 +1,21 @@
+---
+import { copy, writings } from '../lib/site.mjs';
+const { lang } = Astro.props;
+const w = copy[lang].writing;
+---
+<section class="wrap band">
+  <h1>{w.title}</h1>
+  <p class="lead">{w.intro}</p>
+  <p>{w.note}</p>
+  <h2 class="sr">{copy[lang].nav.writing}</h2>
+  <ul class="projects">{writings.map(x => <li class="project">
+    <div>
+      <h3>{x.title[lang]}</h3>
+      <p class="years">{[x.university, x.year].filter(Boolean).join(', ')}</p>
+    </div>
+    <div>
+      <p>{x.summary[lang]}</p>
+      <ul class="methods"><li>{w.kinds[x.kind]}</li><li>{w.authorship[x.authorship]}</li></ul>
+    </div>
+  </li>)}</ul>
+</section>

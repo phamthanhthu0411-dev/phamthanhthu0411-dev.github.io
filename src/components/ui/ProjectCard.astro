@@ -1,0 +1,17 @@
+---
+import { copy, years } from '../../lib/site.mjs';
+import MethodTag from './MethodTag.astro';
+const { project: p, lang, lenses = false } = Astro.props;
+const names = copy[lang].interactive.lens;
+const views = lenses ? [['plain', p.summary], ['method', p.lenses.method], ['ethics', p.lenses.ethics]] : [];
+---
+<li class="project" data-topics={p.topics.join(' ')} data-periods={(p.periods ?? [p]).filter(x => x.start).map(x => `${x.start}-${x.end === 'present' ? 9999 : x.end}`).join(' ')}>
+  <div>
+    <h3>{p.title[lang]}</h3>
+    {(p.periods ?? [p]).map(x => <p class="years">{[x.org, years(x, lang)].filter(Boolean).join(', ')}</p>)}
+  </div>
+  <div>
+    {lenses ? views.map(([id, text]) => <p data-lens={id}><span class="lens-name">{names[id]}</span>{text[lang]}</p>) : <p>{p.summary[lang]}</p>}
+    <ul class="methods">{p.methods.map(id => <MethodTag id={id} lang={lang} />)}</ul>
+  </div>
+</li>

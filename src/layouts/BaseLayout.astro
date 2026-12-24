@@ -1,0 +1,70 @@
+---
+import '@fontsource-variable/newsreader/index.css';
+import '@fontsource-variable/inter/index.css';
+import '../../design/tokens.css';
+import '../styles/global.css';
+import '../styles/interactions.css';
+import { copy, link, asset, contact, outputs } from '../lib/site.mjs';
+import LanguageSwitch from '../components/ui/LanguageSwitch.astro';
+import Nav from '../components/ui/Nav.astro';
+const { lang, page } = Astro.props;
+const c = copy[lang];
+const title = page === 'home' ? c.meta.title : `${c[page]?.title ?? c.ui.notFound}, ${c.meta.title}`;
+const abs = p => new URL(p, Astro.site).href;
+const person = {
+  '@context': 'https://schema.org', '@type': 'Person', name: 'Phạm Thị Thanh Thu', url: abs(link('en', 'home')),
+  jobTitle: c.cv.role, description: c.meta.description, knowsLanguage: ['vi', 'en'],
+  address: { '@type': 'PostalAddress', addressLocality: 'Hanoi', addressCountry: 'VN' },
+  alumniOf: ['University of Glasgow', 'University of Malta', 'Tallinn University'].map(name => ({ '@type': 'CollegeOrUniversity', name })),
+  sameAs: [contact.linkedin, contact.orcid].filter(Boolean)
+};
+// Only published work with a DOI is described as a ScholarlyArticle.
+const articles = page !== 'research' ? [] : outputs.filter(o => o.status === 'published' && o.doi).map(o => ({
+  '@context': 'https://schema.org', '@type': 'ScholarlyArticle', headline: o.title.en, datePublished: String(o.year), sameAs: `https://doi.org/${o.doi}`,
+  isPartOf: { '@type': 'Periodical', name: o.venue }, author: o.authors.map(a => ({ '@type': 'Person', name: `${a.given} ${a.family}` }))
+}));
+---
+<!doctype html>
+<html lang={lang} data-page={page}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={c[page]?.intro ?? c.meta.description} />
+  {page === '404' ? <meta name="robots" content="noindex" /> : <>
+  <link rel="canonical" href={abs(link(lang, page))} />
+  <link rel="alternate" hreflang="en" href={abs(link('en', page))} />
+  <link rel="alternate" hreflang="vi" href={abs(link('vi', page))} />
+  <link rel="alternate" hreflang="x-default" href={abs(link('en', page))} />
+  <meta property="og:url" content={abs(link(lang, page))} /></>}
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={c[page]?.intro ?? c.meta.description} />
+  <meta property="og:image" content={abs(asset('og.png'))} />
+  <meta property="og:image:alt" content={c.hero.imageAlt} />
+  <meta property="og:locale" content={lang === 'vi' ? 'vi_VN' : 'en_GB'} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href={asset('favicon.svg')} />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(person).replace(/</g, '\\u003c')} />
+  {articles.map(a => <script is:inline type="application/ld+json" set:html={JSON.stringify(a).replace(/</g, '\\u003c')} />)}
+</head>
+<body>
+  <a class="skip" href="#main">{c.nav.skip}</a>
+  <header class="wrap">
+    <a class="brand" href={link(lang, 'home')}>Phạm Thị Thanh Thu</a>
+    <Nav lang={lang} page={page} />
+    <LanguageSwitch lang={lang} page={page === '404' ? 'home' : page} />
+  </header>
+  <main id="main"><slot /></main>
+  <footer class="wrap"><span>© {new Date().getFullYear()} Phạm Thị Thanh Thu</span><span>{c.ui.footer}</span></footer>
+  <script>
+    import '../scripts/a11y.js';
+    import '../scripts/i18n.js';
+    import '../scripts/filters.js';
+    import '../scripts/trajectory.js';
+    import '../scripts/citations.js';
+    import '../scripts/cv.js';
+    import '../scripts/contact.js';
+  </script>
+</body>
+</html>

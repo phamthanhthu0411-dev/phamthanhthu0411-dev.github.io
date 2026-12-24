@@ -1,0 +1,138 @@
+{
+  "items": [
+    {
+      "id": "nabuuma-2026-adolescents",
+      "project": "better-diets",
+      "status": "published",
+      "year": 2026,
+      "authors": [
+        {
+          "family": "Nabuuma",
+          "given": "Deborah",
+          "initials": "D."
+        },
+        {
+          "family": "Even",
+          "given": "Brice",
+          "initials": "B."
+        },
+        {
+          "family": "Thai",
+          "given": "Hang Thi Minh",
+          "initials": "H. T. M."
+        },
+        {
+          "family": "Pham",
+          "given": "Thi Thanh Thu",
+          "initials": "T. T. T."
+        },
+        {
+          "family": "Fongar-Tiralla",
+          "given": "Andrea",
+          "initials": "A."
+        },
+        {
+          "family": "Truong",
+          "given": "Tuyet Mai",
+          "initials": "T. M."
+        },
+        {
+          "family": "Jordan",
+          "given": "Irmgard",
+          "initials": "I."
+        },
+        {
+          "family": "Termote",
+          "given": "Céline",
+          "initials": "C."
+        }
+      ],
+      "title": {
+        "en": "Adolescents’ interactions with their food environment in Vietnam: A participatory video-based study on factors shaping dietary behavior",
+        "vi": "Adolescents’ interactions with their food environment in Vietnam: A participatory video-based study on factors shaping dietary behavior"
+      },
+      "confirmed": true,
+      "doi": "10.1016/j.cdnut.2026.107706",
+      "venue": "Current Developments in Nutrition",
+      "volume": "10",
+      "issue": "6",
+      "pages": "107706",
+      "description": {
+        "en": "In a participatory video project, 52 teenagers in urban, peri-urban and rural Vietnam filmed the food around their homes and schools. Price, distance and lack of time shaped most of their choices, with social media and trends adding to the pull.",
+        "vi": "Trong một dự án làm video có sự tham gia, 52 học sinh 15–17 tuổi ở thành thị, ven đô và nông thôn Việt Nam đã quay lại môi trường thực phẩm quanh nhà và trường. Giá cả, khoảng cách và thiếu thời gian chi phối phần lớn lựa chọn của các em, bên cạnh sức hút của mạng xã hội và trào lưu."
+      },
+      "contribution": {
+        "en": "My part: conducting the research and analysing the data, with three colleagues.",
+        "vi": "Phần của tôi: thực hiện nghiên cứu và phân tích dữ liệu, cùng ba đồng nghiệp."
+      },
+      "apa": "Nabuuma, D., Even, B., Thai, H. T. M., Pham, T. T. T., Fongar-Tiralla, A., Truong, T. M., Jordan, I., & Termote, C. (2026). Adolescents’ interactions with their food environment in Vietnam: A participatory video-based study on factors shaping dietary behavior. Current Developments in Nutrition, 10(6), 107706. https://doi.org/10.1016/j.cdnut.2026.107706",
+      "bibtex": "@article{nabuuma-2026-adolescents,\n  author = {Nabuuma, Deborah and Even, Brice and Thai, Hang Thi Minh and Pham, Thi Thanh Thu and Fongar-Tiralla, Andrea and Truong, Tuyet Mai and Jordan, Irmgard and Termote, Céline},\n  title = {{Adolescents’ interactions with their food environment in Vietnam: A participatory video-based study on factors shaping dietary behavior}},\n  year = {2026},\n  journal = {Current Developments in Nutrition},\n  volume = {10},\n  number = {6},\n  pages = {107706},\n  doi = {10.1016/j.cdnut.2026.107706}\n}"
+    },
+    {
+      "id": "pham-2026-icef",
+      "project": "thesis",
+      "status": "conference-paper",
+      "year": 2026,
+      "authors": [
+        {
+          "family": "Pham",
+          "given": "Thi Thanh Thu",
+          "initials": "T. T. T."
+        },
+        {
+          "family": "Kli",
+          "given": "Afroditi",
+          "initials": "A."
+        },
+        {
+          "family": "Le",
+          "given": "Phuong Thuy",
+          "initials": "P. T."
+        }
+      ],
+      "title": {
+        "en": "Empowerment-related reflections in an intergenerational dialogue: Retired teachers and first-year university students in Hanoi",
+        "vi": "Empowerment-related reflections in an intergenerational dialogue: Retired teachers and first-year university students in Hanoi"
+      },
+      "confirmed": true,
+      "doi": null,
+      "venue": "International Conference on Educational Sciences and Foreign Language Teaching (ICEF 2026)",
+      "description": {
+        "en": "A new analysis of the dialogue recorded for my master’s thesis. Students reflected on their phone habits, spoke more openly with the teachers, and found them more approachable than expected. One session cannot show lasting change, and the paper says so.",
+        "vi": "Phân tích mới từ buổi đối thoại được ghi lại cho luận văn thạc sĩ. Các sinh viên nhìn lại cách mình dùng điện thoại, trò chuyện cởi mở hơn và thấy giáo viên nghỉ hưu dễ gần hơn mình nghĩ. Bài viết nêu rõ rằng một buổi gặp chưa thể chứng minh sự thay đổi lâu dài."
+      },
+      "contribution": {
+        "en": "My part: first author. I facilitated the session, prepared and translated the transcript, and analysed the data.",
+        "vi": "Phần của tôi: tác giả thứ nhất. Tôi điều phối buổi đối thoại, gỡ băng, dịch và phân tích dữ liệu."
+      },
+      "apa": "Pham, T. T. T., Kli, A., & Le, P. T. (2026). Empowerment-related reflections in an intergenerational dialogue: Retired teachers and first-year university students in Hanoi [Accepted conference paper]. International Conference on Educational Sciences and Foreign Language Teaching (ICEF 2026).",
+      "bibtex": "@unpublished{pham-2026-icef,\n  author = {Pham, Thi Thanh Thu and Kli, Afroditi and Le, Phuong Thuy},\n  title = {{Empowerment-related reflections in an intergenerational dialogue: Retired teachers and first-year university students in Hanoi}},\n  year = {2026},\n  howpublished = {International Conference on Educational Sciences and Foreign Language Teaching (ICEF 2026)},\n  note = {Accepted conference paper}\n}"
+    },
+    {
+      "id": "pham-2020-thesis",
+      "project": "thesis",
+      "status": "thesis",
+      "year": 2020,
+      "authors": [
+        {
+          "family": "Pham",
+          "given": "Thi Thanh Thu",
+          "initials": "T. T. T."
+        }
+      ],
+      "title": {
+        "en": "Intergenerational learning between retired teachers and the youth as a medium for social cohesion in the rural area of Viet Nam",
+        "vi": "Học tập liên thế hệ giữa giáo viên nghỉ hưu và người trẻ, một cách gắn kết xã hội ở nông thôn Việt Nam"
+      },
+      "confirmed": true,
+      "doi": null,
+      "venue": "University of Glasgow, University of Malta, Tallinn University",
+      "description": {
+        "en": "I brought five retired teachers and six first-year students together for shared activities and a dialogue about phones, messaging and family. Both sides came to understand each other better, but one session did not create a lasting bond.",
+        "vi": "Tôi mời năm giáo viên nghỉ hưu và sáu sinh viên năm nhất cùng tham gia hoạt động và đối thoại về điện thoại, nhắn tin và gia đình. Hai bên hiểu nhau hơn, nhưng một buổi gặp chưa đủ tạo nên sự gắn bó lâu dài."
+      },
+      "apa": "Pham, T. T. T. (2020). Intergenerational learning between retired teachers and the youth as a medium for social cohesion in the rural area of Viet Nam [Master’s thesis]. University of Glasgow, University of Malta, Tallinn University.",
+      "bibtex": "@mastersthesis{pham-2020-thesis,\n  author = {Pham, Thi Thanh Thu},\n  title = {{Intergenerational learning between retired teachers and the youth as a medium for social cohesion in the rural area of Viet Nam}},\n  year = {2020},\n  school = {University of Glasgow, University of Malta, Tallinn University}\n}"
+    }
+  ]
+}

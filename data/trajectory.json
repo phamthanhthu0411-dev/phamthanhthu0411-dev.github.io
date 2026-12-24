@@ -1,0 +1,217 @@
+{
+  "from": 2013,
+  "strands": [
+    {
+      "id": "language",
+      "rows": 1,
+      "title": {
+        "en": "Language",
+        "vi": "Ngôn ngữ"
+      }
+    },
+    {
+      "id": "education",
+      "rows": 1,
+      "title": {
+        "en": "Adult education",
+        "vi": "Giáo dục người lớn"
+      }
+    },
+    {
+      "id": "research",
+      "rows": 2,
+      "title": {
+        "en": "Qualitative research",
+        "vi": "Nghiên cứu định tính"
+      }
+    },
+    {
+      "id": "psychology",
+      "rows": 1,
+      "title": {
+        "en": "Psychology",
+        "vi": "Tâm lý học"
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "translation",
+      "strand": "language",
+      "row": 1,
+      "start": 2013,
+      "end": "present",
+      "title": {
+        "en": "Translation and localization",
+        "vi": "Dịch thuật và bản địa hóa"
+      },
+      "body": {
+        "en": "Translating for patients, employees, children and drivers taught me that every reader needs different words. In a clinical research document, one unclear sentence can affect how a patient understands a choice.",
+        "vi": "Dịch cho bệnh nhân, nhân viên, trẻ em và cả người lái xe cho tôi thấy mỗi người đọc cần một cách diễn đạt riêng. Trong tài liệu nghiên cứu lâm sàng, chỉ một câu thiếu rõ ràng cũng có thể ảnh hưởng đến cách bệnh nhân hiểu lựa chọn của mình."
+      }
+    },
+    {
+      "id": "masters",
+      "strand": "education",
+      "row": 1,
+      "start": 2018,
+      "end": 2020,
+      "title": {
+        "en": "International master’s",
+        "vi": "Thạc sĩ quốc tế"
+      },
+      "body": {
+        "en": "A master’s degree in adult education for social change, in Glasgow, Malta and Tallinn, gave me a social science foundation.",
+        "vi": "Chương trình thạc sĩ về giáo dục người lớn vì biến đổi xã hội, tại Glasgow, Malta và Tallinn, cho tôi nền tảng khoa học xã hội."
+      }
+    },
+    {
+      "id": "thesis",
+      "strand": "research",
+      "row": 1,
+      "start": 2020,
+      "end": 2020,
+      "title": {
+        "en": "Thesis",
+        "vi": "Luận văn"
+      },
+      "body": {
+        "en": "I brought retired teachers and students together to talk about technology, family and what they could learn from each other.",
+        "vi": "Tôi mời giáo viên nghỉ hưu và sinh viên cùng trò chuyện về công nghệ, gia đình và những điều họ có thể học từ nhau."
+      }
+    },
+    {
+      "id": "coaching",
+      "strand": "psychology",
+      "row": 1,
+      "start": 2022,
+      "end": 2022,
+      "title": {
+        "en": "Health coaching",
+        "vi": "Huấn luyện sức khỏe"
+      },
+      "body": {
+        "en": "A certificate course introduced me to motivational interviewing and nonviolent communication.",
+        "vi": "Khóa học lấy chứng chỉ giúp tôi làm quen với phỏng vấn tạo động lực và giao tiếp trắc ẩn."
+      }
+    },
+    {
+      "id": "ciat",
+      "strand": "research",
+      "row": 1,
+      "start": 2023,
+      "end": 2026,
+      "title": {
+        "en": "Food and nutrition research with CIAT",
+        "vi": "Nghiên cứu thực phẩm và dinh dưỡng cùng CIAT"
+      },
+      "body": {
+        "en": "Project-based qualitative analysis and participatory workshops brought research and community communication together in practice.",
+        "vi": "Phân tích định tính và workshop có sự tham gia, theo từng dự án, giúp tôi kết nối nghiên cứu với truyền thông cộng đồng trong thực tế."
+      }
+    },
+    {
+      "id": "teaching",
+      "strand": "education",
+      "row": 1,
+      "start": 2025,
+      "end": 2025,
+      "title": {
+        "en": "Teaching certificate",
+        "vi": "Chứng chỉ sư phạm"
+      },
+      "body": {
+        "en": "A certificate in higher education teaching from Hanoi Pedagogical University 2.",
+        "vi": "Chứng chỉ Nghiệp vụ Sư phạm Đại học của Trường Đại học Sư phạm Hà Nội 2."
+      }
+    },
+    {
+      "id": "article",
+      "strand": "research",
+      "row": 2,
+      "start": 2026,
+      "end": 2026,
+      "title": {
+        "en": "Published article",
+        "vi": "Bài báo công bố"
+      },
+      "body": {
+        "en": "I co-authored a study in which teenagers filmed their own food environments, published in Current Developments in Nutrition.",
+        "vi": "Tôi là đồng tác giả một nghiên cứu, trong đó học sinh tự quay môi trường thực phẩm của mình, đăng trên Current Developments in Nutrition."
+      }
+    },
+    {
+      "id": "degree",
+      "strand": "psychology",
+      "row": 1,
+      "start": 2026,
+      "end": "present",
+      "title": {
+        "en": "Psychology degree",
+        "vi": "Văn bằng 2"
+      },
+      "body": {
+        "en": "A second bachelor’s degree at VNU University of Social Sciences and Humanities adds formal training in psychology, with a clinical and counselling orientation.",
+        "vi": "Văn bằng 2 Tâm lý học, định hướng lâm sàng và tham vấn, tại Trường Đại học Khoa học Xã hội và Nhân văn, ĐHQGHN, cho tôi nền tảng đào tạo chính quy về tâm lý học."
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": "masters",
+      "to": "thesis",
+      "why": {
+        "en": "The thesis completed the degree.",
+        "vi": "Luận văn hoàn tất chương trình thạc sĩ."
+      }
+    },
+    {
+      "from": "masters",
+      "to": "teaching",
+      "why": {
+        "en": "From how adults learn to how to teach them.",
+        "vi": "Từ cách người lớn học đến cách dạy họ."
+      }
+    },
+    {
+      "from": "thesis",
+      "to": "ciat",
+      "why": {
+        "en": "Both use participatory, qualitative methods.",
+        "vi": "Cả hai đều dùng phương pháp định tính có sự tham gia."
+      }
+    },
+    {
+      "from": "ciat",
+      "to": "article",
+      "why": {
+        "en": "The article reports one of these studies.",
+        "vi": "Bài báo trình bày một trong các nghiên cứu này."
+      }
+    },
+    {
+      "from": "translation",
+      "to": "degree",
+      "why": {
+        "en": "I have localized personality and team development tools.",
+        "vi": "Tôi từng bản địa hóa các công cụ về thiên hướng tính cách và phát triển đội nhóm."
+      }
+    },
+    {
+      "from": "thesis",
+      "to": "degree",
+      "why": {
+        "en": "Both ask what helps people understand each other.",
+        "vi": "Cả hai cùng hỏi điều gì giúp con người hiểu nhau."
+      }
+    },
+    {
+      "from": "coaching",
+      "to": "degree",
+      "why": {
+        "en": "Coaching was a first look at how conversations support change.",
+        "vi": "Khóa huấn luyện là lần đầu tôi tìm hiểu cách trò chuyện hỗ trợ sự thay đổi."
+      }
+    }
+  ]
+}

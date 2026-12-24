@@ -1,0 +1,43 @@
+---
+import data from '../../../data/trajectory.json';
+import { copy, years } from '../../lib/site.mjs';
+const { lang } = Astro.props;
+const t = copy[lang].interactive.trajectory;
+const { from, strands, nodes, links } = data;
+const last = Math.max(new Date().getFullYear(), ...nodes.map(n => n.start));
+const top = Object.fromEntries(strands.map((s, i) => [s.id, 2 + strands.slice(0, i).reduce((n, x) => n + x.rows, 0)]));
+const end = n => n.end === 'present' ? last : n.end;
+const list = [...nodes].sort((a, b) => a.start - b.start || end(b) - end(a));
+const linked = id => links.filter(l => l.from === id || l.to === id).map(l => ({ why: l.why[lang], node: nodes.find(n => n.id === (l.from === id ? l.to : l.from)) }));
+const uid = id => `tx-${lang}-${id}`;
+const cols = Array.from({ length: last - from + 1 }, (_, i) => from + i);
+// Early years hold a single long bar, so they get narrower columns.
+const template = `7rem ${cols.map(y => `minmax(0, ${y < 2018 ? 0.25 : 1}fr)`).join(' ')}`;
+---
+<div class="tx" data-trajectory data-links={JSON.stringify(links.map(l => [l.from, l.to]))}>
+  <p class="years js">{t.open}</p>
+  <ol aria-label={t.label} style={`--cols:${template}`}>
+    {strands.map(s => <li class="tx-strand" aria-hidden="true" style={`grid-row:${top[s.id]}/span ${s.rows}`}>{s.title[lang]}</li>)}
+    {cols.filter(y => y === from || y >= 2018 && y % 2 === 0).map(y => <li class="tx-year" aria-hidden="true" style={`grid-column:${y - from + 2}`}>{y}</li>)}
+    {list.map((n, i) => <li class="tx-item">
+      <button type="button" id={uid(n.id)} class={`tx-node s-${n.strand}`} data-node={n.id} data-row={top[n.strand] + n.row - 1} aria-expanded="false" aria-controls={`${uid(n.id)}-panel`} tabindex={i ? -1 : 0}
+        style={`grid-row:${top[n.strand] + n.row - 1};grid-column:${n.start - from + 2}/${end(n) - from + 3}`}>
+        <span class="tx-when">{years(n, lang)}</span> <span>{n.title[lang]}</span>
+      </button>
+      <div class="tx-panel" id={`${uid(n.id)}-panel`} role="region" aria-labelledby={uid(n.id)}>
+        <div>
+          <h3>{n.title[lang]}</h3>
+          <p class="years">{strands.find(s => s.id === n.strand).title[lang]}, {years(n, lang)}</p>
+          <p>{n.body[lang]}</p>
+        </div>
+        <div>
+          <h4>{t.linked}</h4>
+          <ul>{linked(n.id).map(l => <li><button type="button" class="link js" data-go={l.node.id}>{l.node.title[lang]}</button><b class="nojs">{l.node.title[lang]}</b><br />{l.why}</li>)}</ul>
+        </div>
+        <button type="button" class="tx-close js" data-close>{t.close}</button>
+      </div>
+    </li>)}
+    <li class="tx-lines" aria-hidden="true"><svg focusable="false" aria-hidden="true"></svg></li>
+  </ol>
+  <p class="sr" role="status" aria-live="polite" data-say></p>
+</div>

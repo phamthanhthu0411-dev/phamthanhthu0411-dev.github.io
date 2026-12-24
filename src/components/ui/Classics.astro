@@ -1,0 +1,34 @@
+---
+// Confucian sources behind the lessons: Eight Virtues, Di Zi Gui passages, Five Constants.
+import { copy, classics } from '../../lib/site.mjs';
+const { lang } = Astro.props;
+const t = copy[lang].teaching.classics;
+---
+<section class="soft">
+  <div class="wrap band">
+    <h2>{t.title}</h2>
+    <p class="lead">{t.intro}</p>
+
+    <h3 class="mt-12">{t.virtues}</h3>
+    <p>{t.virtuesNote}</p>
+    <ul class="virtues">{classics.virtues.map(v => <li>
+      <span class="han" lang="zh-Hant" aria-hidden="true">{v.han}</span>
+      <div><h4>{v.name[lang]}</h4><p>{v.body[lang]}</p></div>
+    </li>)}</ul>
+
+    <h3 class="mt-12">{t.passages}</h3>
+    <p>{t.passagesNote}</p>
+    <ul class="passages">{classics.passages.map(p => <li>
+      <span class="han" lang="zh-Hant">{p.han}</span>
+      <h4>{p.theme[lang]}</h4>
+      <p>{p.body[lang]}</p>
+    </li>)}</ul>
+
+    <div class="two mt-12">
+      <div><h3>{t.dialogue}</h3><p>{t.dialogueBody}</p></div>
+      <div><h3>{t.constants}</h3><p>{t.constantsNote}</p>
+        <ul class="constants">{classics.constants.map(c => <li><span>{c.emotion[lang]}</span><span><span class="han" lang="zh-Hant" aria-hidden="true">{c.han}</span> {c.virtue[lang]}</span></li>)}</ul>
+      </div>
+    </div>
+  </div>
+</section>
