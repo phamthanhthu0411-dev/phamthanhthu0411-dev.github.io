@@ -112,7 +112,18 @@ for (const r of tx.rows) {
 for (const p of data.projects.filter(p => p.research)) for (const k of ['method', 'ethics']) both(p.lenses?.[k], `project ${p.id}.lenses.${k}`);
 
 // 6. Credentials and contact.
-for (const k of ['education', 'experience']) { unique(cred[k], k); for (const c of cred[k]) { period(c, `${k} ${c.id}`); both(c.title, `${k} ${c.id}.title`); } }
+both(cred.summary, 'credentials.summary');
+cred.skills.forEach((x, i) => { both(x.title, `skill ${i + 1}.title`); both(x.body, `skill ${i + 1}.body`); });
+for (const k of ['experience', 'language', 'education']) {
+  unique(cred[k], k);
+  for (const c of cred[k]) {
+    const at = `${k} ${c.id}`;
+    // A degree in progress may carry its expected final year.
+    period(k === 'education' && c.end > THIS_YEAR && c.end <= THIS_YEAR + 6 ? { ...c, end: 'present' } : c, at);
+    both(c.title, `${at}.title`); both(c.org, `${at}.org`);
+    if (c.points) need(c.points.en.length === c.points.vi.length, `${at}.points: en and vi lists differ in length`);
+  }
+}
 for (const k of ['tools', 'languages']) need(cred[k].en.length === cred[k].vi.length, `${k}: en and vi lists differ in length`);
 if (!contact.email) warnings.push('contact.email is empty: the contact page will not be published');
 else need(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact.email), 'contact.email is not an email address');

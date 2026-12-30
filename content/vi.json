@@ -89,7 +89,7 @@
         },
         {
           "title": "Tham vấn tâm lý trên nền tảng gia đình và giá trị truyền thống",
-          "body": "Tham vấn tâm lý có thể dựa trên nền tảng gia đình, các giá trị truyền thống và triết học phương Đông như thế nào. Tôi tập trung vào Ngũ thường của Khổng Tử (Nhân, Nghĩa, Lễ, Trí, Tín) và Bát Đức (Hiếu, Đễ, Trung, Tín, Lễ, Nghĩa, Liêm, Sỉ)."
+          "body": "Tham vấn tâm lý có thể dựa trên nền tảng gia đình, các giá trị truyền thống và triết học phương Đông như thế nào. Tôi tập trung vào Ngũ thường của Nho giáo (Nhân, Nghĩa, Lễ, Trí, Tín) và Bát Đức (Hiếu, Đễ, Trung, Tín, Lễ, Nghĩa, Liêm, Sỉ)."
         }
       ],
       "open": "Tôi sẵn sàng hợp tác viết bài về các chủ đề này.",
@@ -213,17 +213,21 @@
     "title": "Lý lịch khoa học",
     "print": "In hoặc lưu PDF",
     "education": "Học vấn và chứng chỉ",
-    "experience": "Kinh nghiệm",
+    "experience": "Kinh nghiệm làm việc",
     "outputs": "Công bố và luận văn",
     "tools": "Công cụ",
     "languages": "Ngôn ngữ",
-    "role": "Nhà nghiên cứu định tính và dịch giả Anh–Việt",
+    "role": "Nhà nghiên cứu định tính, điều phối viên và nhà giáo dục",
     "controls": {
       "choose": "Chọn các mục để hiển thị và in",
       "all": "Hiện tất cả",
       "count": "Đang hiện {n} trên {total} mục",
       "none": "Hãy chọn ít nhất một mục để in."
-    }
+    },
+    "download": "Tải CV (PDF, tiếng Anh)",
+    "summary": "Giới thiệu",
+    "skills": "Kỹ năng chính",
+    "language": "Dịch thuật, bản địa hóa và đánh giá ngôn ngữ cho AI"
   },
   "contact": {
     "title": "Liên hệ",

@@ -59,18 +59,20 @@ form+div h2{font-size:var(--t-h3)}code{overflow-wrap:anywhere}
 .cv h2{font-size:1.625rem;margin:var(--s5) 0 var(--s2);color:var(--sage)}
 .entry{display:grid;grid-template-columns:176px minmax(0,1fr) minmax(0,1fr);gap:2px var(--s4);padding:12px 0;border-top:1px solid var(--border)}
 .plain li{padding:6px 0}
+.points{grid-column:2/-1;list-style:disc;padding-inline-start:1.2em;margin:6px 0 0;max-width:46em}.points li{padding:3px 0}
+.cvget{margin:0 0 var(--s3)}
 
 @media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr);min-height:0}.intro{padding:40px max(5vw,16px) 0}.hero svg{height:auto;max-width:560px;margin:auto}}
 @media(max-width:760px){nav{order:3;width:100%;margin:0 -12px}.lang{margin-left:auto}}
-@media(max-width:640px){.two,.project,.entry{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.two,.project,.entry{grid-template-columns:minmax(0,1fr)}.points{grid-column:1}}
 @media print{
   @page{size:A4;margin:16mm}
   body{background:#fff;color:#000;font-size:10.5pt;line-height:1.4}
-  header,footer,.skip,button{display:none!important}
+  header,footer,.skip,button,.cvget{display:none!important}
   .wrap{padding-inline:0}.band{padding-block:0}
   h1{font-size:22pt;margin-bottom:4pt}.cv h2{font-size:13pt;margin:12pt 0 4pt;color:#000;break-after:avoid}
   .screen{display:none}.paper{display:inline}.years{color:#333}
-  .entry{grid-template-columns:36mm minmax(0,1fr) minmax(0,1fr);padding:4pt 0;break-inside:avoid}.plain li{padding:2pt 0;break-inside:avoid}
+  .entry{grid-template-columns:36mm minmax(0,1fr) minmax(0,1fr);padding:4pt 0;break-inside:avoid}.points{margin-top:2pt}.points li{padding:1pt 0}.plain li{padding:2pt 0;break-inside:avoid}
 }
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 h4{font:600 1rem var(--sans);margin:var(--s3) 0 var(--s1)}

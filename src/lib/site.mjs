@@ -19,7 +19,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const path = (lang, page) => [lang === 'vi' && 'vi', page !== 'home' && page].filter(Boolean).join('/');
 export const link = (lang, page) => { const p = path(lang, page); return `${base}/${p}${p ? '/' : ''}`; };
 export const asset = f => `${base}/${f}`;
-const month = (y, m, lang) => !m ? `${y}` : lang === 'vi' ? `${m}/${y}` : `${new Date(Date.UTC(y, m - 1)).toLocaleString('en-GB', { month: 'short', timeZone: 'UTC' })} ${y}`;
+const month = (y, m, lang) => !m ? `${y}` : lang === 'vi' ? `${m}/${y}` : `${new Date(Date.UTC(y, m - 1)).toLocaleString('en-GB', { month: 'short', timeZone: 'UTC' }).slice(0, 3)} ${y}`;
 /** "2021 – 2024", or with startMonth and endMonth "Dec 2022 – Mar 2023". */
 export const years = (x, lang) => {
   if (!x.start) return '';

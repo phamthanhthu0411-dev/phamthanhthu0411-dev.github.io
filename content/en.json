@@ -89,7 +89,7 @@
         },
         {
           "title": "Counselling grounded in family and traditional values",
-          "body": "How psychological counselling can build on the family, and on the traditional values and philosophies of East Asia. I focus on the Five Constants of Confucius (humaneness, righteousness, courtesy, wisdom and trust) and on the Eight Virtues (filial care, sibling respect, loyalty, trust, courtesy, righteousness, integrity and a sense of shame)."
+          "body": "How psychological counselling can build on the family, and on the traditional values and philosophies of East Asia. I focus on the Five Constants of Confucianism (humaneness, righteousness, courtesy, wisdom and trust) and on the Eight Virtues (filial care, sibling respect, loyalty, trust, courtesy, righteousness, integrity and a sense of shame)."
         }
       ],
       "open": "I am open to co-writing papers on these topics.",
@@ -213,17 +213,21 @@
     "title": "Curriculum vitae",
     "print": "Print or save as PDF",
     "education": "Education and certificates",
-    "experience": "Experience",
+    "experience": "Professional experience",
     "outputs": "Publications and thesis",
     "tools": "Tools",
     "languages": "Languages",
-    "role": "Qualitative researcher and English–Vietnamese translator",
+    "role": "Qualitative researcher, facilitator and educator",
     "controls": {
       "choose": "Choose sections to show and print",
       "all": "Show all",
       "count": "{n} of {total} sections shown",
       "none": "Choose at least one section to print."
-    }
+    },
+    "download": "Download CV (PDF)",
+    "summary": "Summary",
+    "skills": "Key skills",
+    "language": "Language services and AI evaluation"
   },
   "contact": {
     "title": "Contact",

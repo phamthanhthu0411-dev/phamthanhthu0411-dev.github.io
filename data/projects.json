@@ -26,7 +26,6 @@
         "en": "Qualitative data analysis for a project with Vietnam’s National Institute of Nutrition, and coordination of participatory workshops in Sơn La province.",
         "vi": "Phân tích dữ liệu định tính cho dự án cùng Viện Dinh dưỡng, và điều phối workshop có sự tham gia tại tỉnh Sơn La."
       },
-      "hideInCv": true,
       "lenses": {
         "method": {
           "en": "Qualitative coding in MAXQDA and participatory workshops. In the published study, teenagers made their own videos, and the team analysed both the videos and the workshop transcripts.",
@@ -99,12 +98,10 @@
       "summary": {
         "en": "Freelance work for international organizations, and Vietnamese localization in the team at Tridge (2021 – 2024). Clinical research and health materials, corporate learning, ethics and compliance training, personality and team development tools, product interfaces and children’s books.",
         "vi": "Làm việc tự do cho các tổ chức quốc tế và tham gia đội bản địa hóa tiếng Việt của Tridge (2021 – 2024). Tài liệu y tế và nghiên cứu lâm sàng, đào tạo doanh nghiệp, đào tạo về đạo đức và tuân thủ, công cụ về thiên hướng tính cách và phát triển đội nhóm, giao diện sản phẩm và sách thiếu nhi."
-      },
-      "hideInCv": true
+      }
     },
     {
       "id": "rmit",
-      "roleOnlyInCv": true,
       "group": "academic-coordination",
       "start": 2026,
       "end": 2026,
@@ -118,24 +115,26 @@
         "vi": "Trợ lý nghiên cứu"
       },
       "role": {
-        "en": "Research assistant, part-time contract",
-        "vi": "Trợ lý nghiên cứu, hợp đồng bán thời gian"
+        "en": "Research Assistant (Contingent)",
+        "vi": "Trợ lý nghiên cứu (hợp đồng theo thời vụ)"
       },
       "summary": {
-        "en": "Part-time support for a university research project.",
-        "vi": "Hỗ trợ bán thời gian cho một dự án nghiên cứu của trường."
+        "en": "Prepared bilingual research materials, including recruitment invitations, semi-structured interview questions, and participant information and consent forms, for interviews with mental wellbeing workers. Reviewed existing literature on AI companion apps to evaluate their effectiveness.",
+        "vi": "Chuẩn bị tài liệu nghiên cứu song ngữ, gồm thư mời tham gia, câu hỏi phỏng vấn bán cấu trúc, bản thông tin và phiếu đồng ý tham gia nghiên cứu, cho các cuộc phỏng vấn với người làm công tác chăm sóc sức khỏe tinh thần. Tổng quan các tài liệu hiện có về ứng dụng AI đồng hành để đánh giá hiệu quả của chúng."
       },
       "lenses": {
         "method": {
-          "en": "Part-time support within a university research team.",
-          "vi": "Hỗ trợ bán thời gian trong nhóm nghiên cứu của trường đại học."
+          "en": "Bilingual semi-structured interview questions for interviews with mental wellbeing workers, and a review of existing literature on AI companion apps.",
+          "vi": "Câu hỏi phỏng vấn bán cấu trúc song ngữ cho các cuộc phỏng vấn với người làm công tác chăm sóc sức khỏe tinh thần, và tổng quan tài liệu hiện có về ứng dụng AI đồng hành."
         },
         "ethics": {
-          "en": "Details are shared only with the research team’s agreement.",
-          "vi": "Thông tin chi tiết chỉ được chia sẻ khi nhóm nghiên cứu đồng ý."
+          "en": "Bilingual participant information and consent forms for the interviews.",
+          "vi": "Bản thông tin và phiếu đồng ý tham gia nghiên cứu bằng hai ngôn ngữ, chuẩn bị cho các cuộc phỏng vấn."
         }
       },
-      "research": true
+      "research": true,
+      "startMonth": 6,
+      "endMonth": 10
     },
     {
       "id": "coordination",
@@ -149,8 +148,8 @@
           "end": 2018,
           "endMonth": 7,
           "role": {
-            "en": "Project coordinator",
-            "vi": "Điều phối dự án"
+            "en": "Program Officer",
+            "vi": "Cán bộ chương trình"
           },
           "org": "Thrive Networks"
         },
@@ -160,8 +159,8 @@
           "end": 2023,
           "endMonth": 3,
           "role": {
-            "en": "Vietnamese coordinator, short-term project",
-            "vi": "Điều phối viên tiếng Việt, dự án ngắn hạn"
+            "en": "Vietnamese Coordinator",
+            "vi": "Điều phối viên tiếng Việt"
           },
           "org": "The University of Queensland"
         }
