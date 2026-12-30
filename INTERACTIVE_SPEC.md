@@ -2,25 +2,19 @@
 
 Plain HTML, CSS and JavaScript. No framework and no network request, so everything runs on GitHub Pages at any path. Markup is in `src/components/interactive/`, behaviour in `src/scripts/` (one ES module each), styles in `src/styles/interactions.css`.
 
-**Rule for every module:** the content is in the HTML first. Without JavaScript, all stages, all three project views, both translations and the APA citation can still be read.
+**Rule for every module:** the content is in the HTML first. Without JavaScript, all stages, all three project views and the APA citation can still be read.
 
 ## 1. TrajectoryExplorer
 
 Home page. Props: `lang`. Data: `data/trajectory.json`.
 
-| Key | Action |
-|---|---|
-| Tab | Enters the chart at one stage, then goes on to the open panel |
-| Left, Right | Previous or next stage by year |
-| Up, Down | Nearest stage in the strand above or below |
-| Home, End | First or last stage |
-| Enter, Space | Opens or closes the stage |
-| Escape | Closes the panel and returns focus to its stage |
+A Gantt chart with one row per main heading: title, years, then bars on a shared scale. A bar that ends in a point is still going. An open row lists its items with their years.
 
-- From 1100px: a chart with one row per strand, and lines for the connections. Narrower: an accordion in order of time, where Up and Down also move by one stage.
-- Stages are buttons with `aria-expanded` and `aria-controls`. Opening one announces its text politely. The lines are decorative; the panel states every connection in words.
+- Each row is a native `<details>`, so Tab, Enter, Space and screen readers work without JavaScript. Opening one row closes the others. Escape closes the open row and keeps focus on it.
+- The bars and the year scale are decorative. The years are also written in every row.
+- Up to 960px, the bar moves below the title and years.
 
-Data: `strands[{ id, rows, title }]`, `nodes[{ id, strand, row, start, end, title, body }]`, `links[{ from, to, why }]`.
+Data: `rows[{ id, title, items[{ title, start, end, body }] }]`. Bars come from the items; one that lies inside another is not drawn twice. Add `start` and `end` to a row to draw one bar instead.
 
 ## 2. LensToggle
 

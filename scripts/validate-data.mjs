@@ -102,9 +102,13 @@ for (const [k, fields] of [['virtues', ['name', 'body']], ['passages', ['theme',
   cl[k].forEach((x, i) => { const at = `classics.${k} ${i + 1}`; need(/^[\p{Script=Han}，]+$/u.test(x.han ?? ''), `${at}: Chinese text is missing`); for (const f of fields) both(x[f], `${at}.${f}`); });
 
 // Interactive modules.
-const tx = read('data/trajectory.json'), txIds = unique(tx.nodes, 'trajectory');
-for (const n of tx.nodes) { period(n, `trajectory ${n.id}`); both(n.title, `trajectory ${n.id}.title`); both(n.body, `trajectory ${n.id}.body`); need(tx.strands.some(s => s.id === n.strand && n.row <= s.rows), `trajectory ${n.id}: unknown strand or row`); need(n.start >= tx.from, `trajectory ${n.id}: starts before ${tx.from}`); }
-for (const l of tx.links) { need(txIds.has(l.from) && txIds.has(l.to), `trajectory link ${l.from} to ${l.to}: unknown stage`); both(l.why, `trajectory link ${l.from} to ${l.to}`); }
+const tx = read('data/trajectory.json');
+unique(tx.rows, 'trajectory');
+for (const r of tx.rows) {
+  both(r.title, `trajectory ${r.id}.title`); need(r.items?.length, `trajectory ${r.id}: no items`);
+  if (r.start) period(r, `trajectory ${r.id}`);
+  r.items.forEach((x, i) => { const at = `trajectory ${r.id}, item ${i + 1}`; period(x, at); both(x.title, `${at}.title`); both(x.body, `${at}.body`); need(x.start >= tx.from, `${at}: starts before ${tx.from}`); });
+}
 for (const p of data.projects.filter(p => p.research)) for (const k of ['method', 'ethics']) both(p.lenses?.[k], `project ${p.id}.lenses.${k}`);
 
 // 6. Credentials and contact.

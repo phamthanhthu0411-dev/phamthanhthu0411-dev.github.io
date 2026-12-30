@@ -315,10 +315,8 @@
   },
   "interactive": {
     "trajectory": {
-      "open": "Chọn một chặng để đọc thêm. Với bàn phím, dùng phím mũi tên để di chuyển, Enter để mở và Escape để đóng.",
-      "label": "Các chặng đường từ 2013 đến nay",
-      "linked": "Liên kết với",
-      "close": "Đóng"
+      "open": "Chọn một mục để đọc thêm.",
+      "label": "Các chặng đường từ 2013 đến nay"
     },
     "lens": {
       "label": "Đọc dự án theo góc nhìn",

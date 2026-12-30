@@ -315,10 +315,8 @@
   },
   "interactive": {
     "trajectory": {
-      "open": "Choose a stage to read more. With a keyboard, use the arrow keys, Enter to open and Escape to close.",
-      "label": "Career stages, 2013 to today",
-      "linked": "Connected to",
-      "close": "Close"
+      "open": "Choose a row to read more.",
+      "label": "Career stages, 2013 to today"
     },
     "lens": {
       "label": "Read the projects as",
